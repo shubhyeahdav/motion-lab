@@ -1,0 +1,462 @@
+{
+ "fps": 30,
+ "frames": 1274,
+ "voice": "am_michael",
+ "speed": 1.14,
+ "scenes": [
+  {
+   "key": "hook",
+   "text": "Why doesn't ChatGPT recommend you? Two sites. One question. Watch.",
+   "vo_start": 0.25,
+   "vo_len": 4.538,
+   "start": 0,
+   "end": 5.013,
+   "from": 0,
+   "dur": 150,
+   "vo_from": 8,
+   "words": [
+    {
+     "w": "Why",
+     "f": 8
+    },
+    {
+     "w": "doesn't",
+     "f": 15
+    },
+    {
+     "w": "ChatGPT",
+     "f": 29
+    },
+    {
+     "w": "recommend",
+     "f": 42
+    },
+    {
+     "w": "you?",
+     "f": 59
+    },
+    {
+     "w": "Two",
+     "f": 73
+    },
+    {
+     "w": "sites.",
+     "f": 80
+    },
+    {
+     "w": "One",
+     "f": 97
+    },
+    {
+     "w": "question.",
+     "f": 105
+    },
+    {
+     "w": "Watch.",
+     "f": 127
+    }
+   ]
+  },
+  {
+   "key": "read",
+   "text": "Left: plain words. Headline, price, phone, all text. Right: a beautiful image, with the words baked in. Guess which one it names.",
+   "vo_start": 5.238,
+   "vo_len": 8.285,
+   "start": 5.013,
+   "end": 13.748,
+   "from": 150,
+   "dur": 262,
+   "vo_from": 157,
+   "words": [
+    {
+     "w": "Left:",
+     "f": 157
+    },
+    {
+     "w": "plain",
+     "f": 167
+    },
+    {
+     "w": "words.",
+     "f": 178
+    },
+    {
+     "w": "Headline,",
+     "f": 194
+    },
+    {
+     "w": "price,",
+     "f": 213
+    },
+    {
+     "w": "phone,",
+     "f": 226
+    },
+    {
+     "w": "all",
+     "f": 239
+    },
+    {
+     "w": "text.",
+     "f": 247
+    },
+    {
+     "w": "Right:",
+     "f": 262
+    },
+    {
+     "w": "a",
+     "f": 273
+    },
+    {
+     "w": "beautiful",
+     "f": 277
+    },
+    {
+     "w": "image,",
+     "f": 294
+    },
+    {
+     "w": "with",
+     "f": 308
+    },
+    {
+     "w": "the",
+     "f": 316
+    },
+    {
+     "w": "words",
+     "f": 323
+    },
+    {
+     "w": "baked",
+     "f": 334
+    },
+    {
+     "w": "in.",
+     "f": 344
+    },
+    {
+     "w": "Guess",
+     "f": 356
+    },
+    {
+     "w": "which",
+     "f": 366
+    },
+    {
+     "w": "one",
+     "f": 376
+    },
+    {
+     "w": "it",
+     "f": 384
+    },
+    {
+     "w": "names.",
+     "f": 389
+    }
+   ]
+  },
+  {
+   "key": "named",
+   "text": "It named the left one. Same app, same price. The right one got skipped. Not because it's worse. Because it's unreadable.",
+   "vo_start": 13.974,
+   "vo_len": 7.087,
+   "start": 13.748,
+   "end": 21.286,
+   "from": 412,
+   "dur": 227,
+   "vo_from": 419,
+   "words": [
+    {
+     "w": "It",
+     "f": 419
+    },
+    {
+     "w": "named",
+     "f": 424
+    },
+    {
+     "w": "the",
+     "f": 434
+    },
+    {
+     "w": "left",
+     "f": 440
+    },
+    {
+     "w": "one.",
+     "f": 448
+    },
+    {
+     "w": "Same",
+     "f": 460
+    },
+    {
+     "w": "app,",
+     "f": 468
+    },
+    {
+     "w": "same",
+     "f": 478
+    },
+    {
+     "w": "price.",
+     "f": 486
+    },
+    {
+     "w": "The",
+     "f": 501
+    },
+    {
+     "w": "right",
+     "f": 507
+    },
+    {
+     "w": "one",
+     "f": 517
+    },
+    {
+     "w": "got",
+     "f": 523
+    },
+    {
+     "w": "skipped.",
+     "f": 529
+    },
+    {
+     "w": "Not",
+     "f": 548
+    },
+    {
+     "w": "because",
+     "f": 554
+    },
+    {
+     "w": "it's",
+     "f": 566
+    },
+    {
+     "w": "worse.",
+     "f": 574
+    },
+    {
+     "w": "Because",
+     "f": 589
+    },
+    {
+     "w": "it's",
+     "f": 602
+    },
+    {
+     "w": "unreadable.",
+     "f": 609
+    }
+   ]
+  },
+  {
+   "key": "check",
+   "text": "The free check reads what AI reads. 145 checks, 14 questions, in about a minute. It tells you which side you're on.",
+   "vo_start": 21.511,
+   "vo_len": 8.272,
+   "start": 21.286,
+   "end": 30.008,
+   "from": 639,
+   "dur": 261,
+   "vo_from": 645,
+   "words": [
+    {
+     "w": "The",
+     "f": 645
+    },
+    {
+     "w": "free",
+     "f": 653
+    },
+    {
+     "w": "check",
+     "f": 663
+    },
+    {
+     "w": "reads",
+     "f": 675
+    },
+    {
+     "w": "what",
+     "f": 687
+    },
+    {
+     "w": "AI",
+     "f": 697
+    },
+    {
+     "w": "reads.",
+     "f": 703
+    },
+    {
+     "w": "145",
+     "f": 722
+    },
+    {
+     "w": "checks,",
+     "f": 730
+    },
+    {
+     "w": "14",
+     "f": 747
+    },
+    {
+     "w": "questions,",
+     "f": 753
+    },
+    {
+     "w": "in",
+     "f": 776
+    },
+    {
+     "w": "about",
+     "f": 782
+    },
+    {
+     "w": "a",
+     "f": 794
+    },
+    {
+     "w": "minute.",
+     "f": 798
+    },
+    {
+     "w": "It",
+     "f": 819
+    },
+    {
+     "w": "tells",
+     "f": 825
+    },
+    {
+     "w": "you",
+     "f": 837
+    },
+    {
+     "w": "which",
+     "f": 845
+    },
+    {
+     "w": "side",
+     "f": 857
+    },
+    {
+     "w": "you're",
+     "f": 867
+    },
+    {
+     "w": "on.",
+     "f": 880
+    }
+   ]
+  },
+  {
+   "key": "side",
+   "text": "Same app. Same price. One side gets named.",
+   "vo_start": 30.233,
+   "vo_len": 2.988,
+   "start": 30.008,
+   "end": 33.446,
+   "from": 900,
+   "dur": 103,
+   "vo_from": 907,
+   "words": [
+    {
+     "w": "Same",
+     "f": 907
+    },
+    {
+     "w": "app.",
+     "f": 916
+    },
+    {
+     "w": "Same",
+     "f": 929
+    },
+    {
+     "w": "price.",
+     "f": 938
+    },
+    {
+     "w": "One",
+     "f": 955
+    },
+    {
+     "w": "side",
+     "f": 962
+    },
+    {
+     "w": "gets",
+     "f": 971
+    },
+    {
+     "w": "named.",
+     "f": 980
+    }
+   ]
+  },
+  {
+   "key": "cta",
+   "text": "Comment SCAN. Free, about a minute. Why doesn't it recommend you?",
+   "vo_start": 33.671,
+   "vo_len": 3.381,
+   "start": 33.446,
+   "end": 42.476,
+   "from": 1003,
+   "dur": 271,
+   "vo_from": 1010,
+   "words": [
+    {
+     "w": "Comment",
+     "f": 1010
+    },
+    {
+     "w": "SCAN.",
+     "f": 1021
+    },
+    {
+     "w": "Free,",
+     "f": 1033
+    },
+    {
+     "w": "about",
+     "f": 1042
+    },
+    {
+     "w": "a",
+     "f": 1050
+    },
+    {
+     "w": "minute.",
+     "f": 1053
+    },
+    {
+     "w": "Why",
+     "f": 1067
+    },
+    {
+     "w": "doesn't",
+     "f": 1073
+    },
+    {
+     "w": "it",
+     "f": 1084
+    },
+    {
+     "w": "recommend",
+     "f": 1088
+    },
+    {
+     "w": "you?",
+     "f": 1101
+    }
+   ]
+  }
+ ]
+}

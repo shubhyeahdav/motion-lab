@@ -1,0 +1,54 @@
+{
+ "hook_type": {
+  "text": "Why doesn't ChatGPT recommend you?",
+  "pre": 12,
+  "from": 2,
+  "to": 59
+ },
+ "cards_rise": 73,
+ "bar_lift": 97,
+ "push": 127,
+ "scan_lines": [
+  194,
+  213,
+  226
+ ],
+ "dolly_right": 262,
+ "baked_fail": 334,
+ "pull_back": 356,
+ "vs_drop": 391,
+ "named": 424,
+ "skipped": 529,
+ "unreadable": 609,
+ "ring_from": 657,
+ "n145": 722,
+ "ring_ticks": [
+  657,
+  662,
+  667,
+  672,
+  677,
+  682,
+  687,
+  692,
+  697,
+  702,
+  707,
+  712,
+  717,
+  722
+ ],
+ "n14": 747,
+ "minute": 798,
+ "which_side": 845,
+ "side_named": 980,
+ "scan_from": 1021,
+ "scan_letters": [
+  1021,
+  1024,
+  1027,
+  1030
+ ],
+ "reply": 1039,
+ "loop_from": 1264
+}
