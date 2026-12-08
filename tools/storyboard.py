@@ -10,19 +10,30 @@ def font(name, size):
 H1, B, R, M, MS = font('segoeuib.ttf', 46), font('segoeuib.ttf', 25), font('segoeui.ttf', 24), font('consolab.ttf', 21), font('consola.ttf', 20)
 
 BOARDS = {
+ 'a2': {
+  'title': 'A2  Two sites, one question  rev 3',
+  'line': 'Hook: "Why doesn’t ChatGPT recommend you?"  42.5 s, loops to frame 1. Rev 3: thin satin 3D, shared graphite CTA.',
+  'shots': [
+   (100, '0:00-0:05', 'Why doesn’t ChatGPT recommend you? Two sites. One question.', 'Night chat bar with the question typed; two EXAMPLE cards rise below it.', 'Settles from 1.18x to 1.0, then pushes into the left card.', 'Keys on the letters, low air, whoosh into the push.', 'STOP: the question'),
+   (300, '0:05-0:14', 'Left: plain words. Right: a beautiful image, with the words baked in.', 'Paper. A scan beam reads the left card line by line; on the right it hits baked-in pixels and a glitch ? appears. A thin VS coin drops between them.', 'Dolly left to right at 1.5x, pull back on "guess".', 'Tick per line, glitch hiss, thud on the coin.', 'LEAN: guess which'),
+   (520, '0:14-0:21', 'It named the left one. The right one got skipped.', 'Stage. Spotlight on the left; thin satin 1 over 0 above the cards, tick and cross coins under them.', 'Slight push to the winner, slide to the skipped card.', 'Thud on "named", cross click on "skipped".', 'STUN: the verdict'),
+   (760, '0:21-0:30', 'The free check reads what AI reads. 145 checks, 14 questions, about a minute.', 'Glass. A ring of 14 ticks fills; 145 lands and swaps to 14; a timer sweeps once.', 'Pushes in on 145, settles back for the sweep.', 'Tick per segment, riser, thud on 145.', 'SNAPBACK: the fix exists'),
+   (988, '0:30-0:33', 'Same app. Same price. One side gets named.', 'Split world: plain side stamped NAMED in green.', 'Eases toward the named side.', 'Stamp thud 2 f after impact.', 'STUN: the restatement'),
+   (1180, '0:33-0:42', 'Comment SCAN. Free, about a minute.', 'Warm cream. The graphite key row presses S, C, A, N; the comment box rises and is answered. Longest beat; fades to night for the loop.', 'Eases from 1.25x to 1.0.', 'Key per letter, soft chime on the reply.', 'CTA: comment keyword'),
+  ]},
  'd3': {
-  'title': 'D3  The sorting room',
+  'title': 'D3  The sorting room  rev 3',
   'line': 'Hook: "What do I fix first? 145 checks run. One answer."  25.5 s, loops to frame 1.',
   'shots': [
    (45, '0:00-0:02', 'What do I fix first?', 'Question typed at the head of a blueprint table; 145 tiles wave out from the centre.', 'Starts tight on the type (1.4x), eases back to the table.', 'Keys on each letter, soft air under.', 'STOP: single question, key visual first'),
-   (80, '0:02-0:04', '145 checks run.', 'Ceramic 145 lands on the table; the tiles dim behind it.', 'Settles at 1.0, small handheld drift.', 'Whoosh 3 f before, thud 2 f after.', 'STUN: the number'),
+   (80, '0:02-0:04', '145 checks run.', 'Thin satin 145 lands on the table; the tiles dim behind it.', 'Settles at 1.0, small handheld drift.', 'Whoosh 3 f before, thud 2 f after.', 'STUN: the number'),
    (198, '0:05-0:08', 'What to fix first, and what it couldn\'t check.', 'Tiles fly into 14 numbered columns. Column 1 lights blue, FIX FIRST. Column 14 goes dashed, COULDN\'T CHECK.', 'Push to column 1 on "what", slide to column 14 on the second "what".', 'Tick on each column, 2 accents in 2 s.', 'LEAN: order out of noise'),
-   (335, '0:08-0:13', 'One fix.', 'Lights out. The hundred-line list folds flat into one tile, which turns into the 3D 1 under a spotlight.', 'Push in on the fold, settle on the 1.', 'Fold swish, thud on "fix".', 'STUN: one answer'),
+   (335, '0:08-0:13', 'One fix.', 'Lights out. The hundred-line list folds flat into one tile, which turns into a thin satin 1 under a spotlight.', 'Push in on the fold, settle on the 1.', 'Fold swish, thud on "fix".', 'STUN: one answer'),
    (455, '0:13-0:16', 'Free. Plain English. About a minute.', 'Iris into glass. A timer ring sweeps once; three chips land on the three words.', 'Pulls back as the chips stack.', 'Tick per chip, ring riser.', 'SNAPBACK: low cost to try'),
-   (670, '0:20-0:25', 'Comment SCAN. What do you fix first?', 'Whip up to warm cream. SCAN typed letter by letter; the check replies. Longest beat; fades to the blueprint so the loop is seamless.', 'Slow ease from 1.4x to 1.16x.', 'Key per letter, soft chime on the reply.', 'CTA: comment keyword'),
+   (670, '0:20-0:25', 'Comment SCAN. What do you fix first?', 'Whip up to warm cream. The graphite key row presses S, C, A, N; the comment box rises and the check replies. Longest beat; fades to the blueprint so the loop is seamless.', 'Eases from 1.25x to 1.0.', 'Key per letter, soft chime on the reply.', 'CTA: comment keyword'),
   ]},
  'e1': {
-  'title': 'E1  The envelope\'s journey',
+  'title': 'E1  The envelope\'s journey  rev 3',
   'line': 'Hook: "Send yourself an enquiry. Right now. Did it arrive?"  30.3 s, loops to frame 1.',
   'shots': [
    (62, '0:00-0:04', 'Send yourself an enquiry. Right now.', 'Opens on the Send button being clicked (frame 6). The EXAMPLE form folds into a 3D envelope that lifts off.', 'Starts at 1.75x on the button, pulls back to the form.', 'Click on frame 6, paper fold, lift whoosh.', 'STOP: a test you can do now'),
@@ -30,10 +41,10 @@ BOARDS = {
    (162, '0:05-0:06', '... lands.', 'It drops into SPAM and the folder snaps shut.', 'Pushes in on the shut folder, then lights out.', 'Thud 2 f after the shut.', 'STUN: the drop'),
    (265, '0:06-0:12', 'Eight months of enquiries. In a folder nobody opens.', 'Slate. Inside spam, JAN to AUG stack up with envelopes; UNOPENED stamp. Inbox panel reads 0.', 'Slow dolly down the months, then across to the inbox.', 'Tick per month, stamp thud.', 'STUN: the cost'),
    (575, '0:12-0:20', 'The free check shows what customers and AI can reach. 145 checks, 14 questions. Then send the test.', 'Iris into blueprint. A beam reads the form line by line; 145 lands, swaps to 14; a TEST envelope pops beside it.', 'Pulls back for the numbers, eases right to the test.', 'Scan hum, ticks on each line, thud on 145 and 14.', 'SNAPBACK: the fix'),
-   (800, '0:24-0:30', 'Comment SCAN. Free, about a minute. Did yours arrive?', 'Whip up to warm cream. SCAN typed and answered; fades back to paper for the loop.', 'Slow ease from 1.4x to 1.16x.', 'Key per letter, soft chime on the reply.', 'CTA: comment keyword'),
+   (800, '0:24-0:30', 'Comment SCAN. Free, about a minute. Did yours arrive?', 'Whip up to warm cream. The graphite key row presses S, C, A, N; the comment box rises and is answered; fades back to paper for the loop.', 'Eases from 1.25x to 1.0.', 'Key per letter, soft chime on the reply.', 'CTA: comment keyword'),
   ]},
  'xray': {
-  'title': 'X-Ray  SaaS launch promo  rev 2',
+  'title': 'X-Ray  SaaS launch promo  rev 3',
   'line': 'Hook: "This is your website. This is what the check sees."  24 s, 120 bpm score with a drop on 145, loops to frame 1.',
   'shots': [
    (22, '0:00-0:01', 'This is your website.', 'Studio ground. The EXAMPLE page rises in a glass browser, tilted toward camera.', 'Settles from 1.08x to 1.0.', 'Low air, nothing else: room for the voice.', 'STOP: your own site, key visual first'),
@@ -42,6 +53,30 @@ BOARDS = {
    (345, '0:07-0:12', 'Fourteen questions, in plain English. Then the one thing to fix first.', 'Fourteen cards fan out; one flips to a plain-English answer; the rest fall away and the EXAMPLE fix card is stamped FIX FIRST.', 'Rises with the flip, settles on the stamp.', 'Pluck run across the fan, break before the stamp.', 'LEAN then STUN: one answer'),
    (440, '0:12-0:16', 'A fixed price, agreed first. Then run it again.', 'On paper, a keyframed Blender paper tag (studio HDRI) drops, bounces once and settles; "agreed first" writes in; a matte loop ring turns once on "again" and holds.', 'Locked, slow drift.', 'Clank on the tag, tick on "agreed", groove back in.', 'SNAPBACK: no surprise cost'),
    (630, '0:20-0:24', 'Comment SCAN. Free. About a minute.', 'A graphite key row lit by the studio HDRI presses S, C, A, N on the beat; the comment is answered. Fades to the studio so the loop is seamless.', 'Fades in, eases from 0.96x to 1.0.', 'Key clicks with a soft kick, chime on the reply.', 'CTA: comment keyword'),
+  ]},
+'lf59-1': {
+  'wide': True,
+  'title': 'The 59-Character Website  Scene 1: The Reader  (16:9 long-form, mock-up gate)',
+  'line': 'Dusk street; every shop is a website; an AI Reader writes the shortlist. 1500 f at 30 fps. Robot on the end card only. Kokoro voice.',
+  'shots': [
+   (60, '0:00-0:03', 'This street is the internet.', 'Dusk street wide, soft 3D shops, warm windows as the key, cool rim. Slow dolly forward.', 'L1 stimulation'),
+   (300, '0:08-0:12', 'Someone else walks it too: an AI Reader.', 'The faceless Reader in a long coat walks right to left, notebook under the arm, past two customers.', 'L2 who is this'),
+   (620, '0:18-0:22', 'The Reader stops. Opens the notebook.', 'The Reader stops at the most beautiful shop (EXAMPLE), notebook open at the chest.', 'L2 the question'),
+   (760, '0:24-0:27', 'And writes... fifty-nine characters.', 'Notebook fills the frame; 59 lands on the word; name, price, phone all blank. Silence 10 f before, thud after.', 'L3 stun'),
+   (900, '0:28-0:32', 'Not the name. Not the price. Not the phone number.', 'Close on the hero sign: its letters turn into grey blocks the Reader cannot read.', 'L3 contrast'),
+   (1380, '0:44-0:50', 'Two problems. Opposite fixes. One test.', 'Title card over the blurred street: THE 59-CHARACTER WEBSITE, lesson 1. Longest hold.', 'L4 promise'),
+  ]},
+ 'lf59-2': {
+  'wide': True,
+  'title': 'The 59-Character Website  Scene 2: Two streets  (16:9 long-form, mock-up gate)',
+  'line': 'Split stage: the same street twice. 2100 f at 30 fps. Demo shop labelled EXAMPLE.',
+  'shots': [
+   (90, '0:50-0:55', 'Every struggling website lives on one of two streets.', 'Split stage: left street dim and empty, right street busy. Two hairline boxes, mono titles.', 'L1'),
+   (420, '1:01-1:06', 'Street one: nobody comes.', 'Left box lit, right dimmed. Shops fine, street empty.', 'L2'),
+   (800, '1:14-1:19', 'Street two: people come... and leave.', 'Right box lit; customers look in the window and turn away (arrows).', 'L3'),
+   (1150, '1:24-1:28', 'Same silence at the till.', 'The EXAMPLE shop card drops into the right box: price missing, phone in the footer, proof an image.', 'L3'),
+   (1500, '1:35-1:40', 'Owners guess wrong all the time.', 'Wrong fixes crossed out: more ads for a page problem, a redesign for an empty street.', 'L3 contrast'),
+   (1950, '1:55-2:00', 'Three tests. You can run all three while you watch.', 'Cream editorial reset: "diagnose" in the accent; three test cards fan out. Longest hold.', 'L4 promise'),
   ]},
 }
 
@@ -60,7 +95,23 @@ page = Image.new('RGB', (PW, PH), '#F4EEE3')
 d = ImageDraw.Draw(page)
 d.text((PAD, 34), bd['title'], font=H1, fill='#0A1628')
 d.text((PAD, 96), bd['line'] + '  Mock-up-first gate: approve these 6 stills before any change to the build.', font=R, fill='#4A5568')
-for n, (fr, tc, say, stage, cam, snd, tag) in enumerate(bd['shots']):
+WIDE = bd.get('wide', False)
+for n, shot in enumerate(bd['shots']):
+    if WIDE:
+        fr, tc, say, stage, tag = shot
+        cx, cy = PAD + (n % 3) * (CW + 20), 160 + (n // 3) * (CH + 20)
+        d.rounded_rectangle((cx, cy, cx + CW, cy + CH), 18, fill='#FFFFFF')
+        im = Image.open(os.path.join(SD, f'{FILM}_sb{n+1}.png')).convert('RGB').resize((746, 420), Image.LANCZOS)
+        page.paste(im, (cx + 20, cy + 56))
+        d.text((cx + 20, cy + 16), f'{n+1:02d}', font=M, fill='#2563EB'); d.text((cx + 70, cy + 16), f'{tc}   f{fr}', font=MS, fill='#6B7280')
+        tx, ty, tw = cx + 20, cy + 492, CW - 40
+        for label, body, fnt in (('SAY', say, B), ('STAGING', stage, R), ('LADDER', tag, R)):
+            d.text((tx, ty), label, font=M, fill='#2563EB'); ty += 28
+            for ln in wrap(d, body, fnt, tw):
+                d.text((tx, ty), ln, font=fnt, fill='#0A1628'); ty += 31
+            ty += 8
+        continue
+    fr, tc, say, stage, cam, snd, tag = shot
     cx, cy = PAD + (n % 3) * (CW + 20), 160 + (n // 3) * (CH + 20)
     d.rounded_rectangle((cx, cy, cx + CW, cy + CH), 18, fill='#FFFFFF')
     im = Image.open(os.path.join(SD, f'{FILM}_sb{n+1}.png')).convert('RGB').resize((IW, IH), Image.LANCZOS)
@@ -73,7 +124,7 @@ for n, (fr, tc, say, stage, cam, snd, tag) in enumerate(bd['shots']):
         for ln in wrap(d, body, fnt, tw):
             d.text((tx, ty), ln, font=fnt, fill='#0A1628'); ty += 31
         ty += 12
-d.text((PAD, PH - 50), 'Kora names are fictional and labelled EXAMPLE. Faceless. The robot is not used in these cuts. Approved claims only.', font=MS, fill='#6B7280')
+d.text((PAD, PH - 50), ('Demo shops are fictional and labelled EXAMPLE. [NEEDS PROOF] 59 characters: confirm with a real scan before production. Faceless; the robot appears on the end card only.' if WIDE else 'Kora names are fictional and labelled EXAMPLE. Faceless. The robot is not used in these cuts. Approved claims only.'), font=MS, fill='#6B7280')
 os.makedirs(OUT, exist_ok=True)
 page.save(os.path.join(OUT, f'{FILM}-storyboard.png'))
 page.save(os.path.join(OUT, f'{FILM}-storyboard.pdf'), resolution=200)
