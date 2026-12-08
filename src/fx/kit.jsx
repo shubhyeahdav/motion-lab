@@ -40,7 +40,7 @@ export const camAt = (f, keys) => ({
   x: lerpKeys(f, keys, 'x', 0), y: lerpKeys(f, keys, 'y', 0), s: lerpKeys(f, keys, 's', 1),
   r: lerpKeys(f, keys, 'r', 0), rx: lerpKeys(f, keys, 'rx', 0), ry: lerpKeys(f, keys, 'ry', 0),
 });
-export const Cam = ({ keys, drift = 1, children, seed = 'cam', at }) => {
+export const Cam = ({ keys, drift = 0.45, children, seed = 'cam', at }) => {
   const cf = useCurrentFrame();
   const f = at ?? cf;
   const a = camAt(f, keys), b = camAt(f - 1, keys);
@@ -198,15 +198,18 @@ export const Caption = ({ words, dark = true, y = 1452, accent, size = 70 }) => 
 export const Scene = ({ dur, ov = 10, enter = 'none', exit = 'none', children }) => {
   const f = useCurrentFrame() - ov; // local frame where 0 is the scene's own start
   const i = ramp(f, -ov, ov * 0.6, 0, 1, EOUT), o = ramp(f, dur - ov * 0.6, dur + ov, 0, 1, EIN);
+  // rev 3: smaller scale jumps and less blur, plus a 6-frame anticipation before every exit (pull back
+  // 2 percent before a push, dip 28 px before a whip) so cuts read as moves with weight, not jumps.
+  const ant = ramp(f, dur - ov * 0.6 - 6, dur - ov * 0.6, 0, 1, EIO) * (1 - o);
   let t = '', op = 1, bl = 0;
-  if (enter === 'push') { t += `scale(${1.45 - 0.45 * i}) `; bl += (1 - i) * 16; op *= i; }
-  if (enter === 'crash') { t += `scale(${1.9 - 0.9 * i}) `; bl += (1 - i) * 22; op *= Math.min(1, i * 2); }
+  if (enter === 'push') { t += `scale(${1.25 - 0.25 * i}) `; bl += (1 - i) * 10; op *= i; }
+  if (enter === 'crash') { t += `scale(${1.4 - 0.4 * i}) `; bl += (1 - i) * 14; op *= Math.min(1, i * 2); }
   if (enter === 'whipUp') { t += `translateY(${(1 - i) * 1500}px) `; bl += (1 - i) * 30; }
   if (enter === 'dark') { op *= ramp(f, -2, 6, 0, 1); }
   let clip = 'none';
   if (enter === 'iris') { const r = ramp(f, -ov, ov, 0, 1500, EOUT); clip = `circle(${r}px at 50% 42%)`; }
-  if (exit === 'push') { t += `scale(${1 + 1.3 * o}) `; bl += o * 18; op *= 1 - o; }
-  if (exit === 'whipUp') { t += `translateY(${-o * 1500}px) `; bl += o * 30; }
+  if (exit === 'push') { t += `scale(${(1 - 0.02 * ant) * (1 + 0.9 * o)}) `; bl += o * 12; op *= 1 - o; }
+  if (exit === 'whipUp') { t += `translateY(${28 * ant - o * 1500}px) `; bl += o * 26; }
   if (exit === 'dark') { op *= 1 - ramp(f, dur - 6, dur + 2, 0, 1); }
   if (exit === 'fade') { op *= 1 - o; }
   return <AbsoluteFill style={{ transform: t || 'none', filter: bl > 0.3 ? `blur(${bl}px)` : 'none', opacity: op, clipPath: clip }}><FrameShift ov={ov}>{children}</FrameShift></AbsoluteFill>;

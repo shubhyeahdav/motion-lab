@@ -46,3 +46,15 @@
   FIX FIRST stamp lands from 1.25x.
 - Pacing checked against the 8 Dec direction pack: beats 61–132 frames, CTA longest, no three equal beats.
 - ArtCraft was not used: Windows Application Control blocks it.
+
+## Rev 3: A2, D3, E1, X-Ray (8 Dec 2026)
+- Owner note: reduce the 3D extrusion; better composition, keyframes, transitions and elements across all four.
+- 3D heroes re-rendered thin (`blender/heroes.py`, `THIN`): numbers 0.06 extrude, 0.011 bevel, satin ceramic and
+  ink under the studio HDRI; coins half as deep; one-turn sequence re-keyed to settle at −8° instead of spinning.
+- One CTA for all four (`ScanCta` in `src/fx/ui.jsx`): the graphite key row presses S, C, A, N on the typed letters,
+  then the comment box rises and is answered. Camera on the CTA eases from 1.25x to 1.0, drift 0.3.
+- Transitions softer: push and crash enter from 1.25x and 1.4x with less blur, and every exit gets a few frames of
+  anticipation before it leaves. Default camera drift halved (0.45).
+- Composition: A2's cropped ghost word removed, the 1–0 score lifted clear of the cards, heroes centred on their
+  anchor; D3's 14 held in screen space so it stops drifting into the corner while the camera tracks.
+- Storyboards: `docs/<film>-rev3-storyboard.jpg`.

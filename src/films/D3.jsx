@@ -6,7 +6,7 @@ import { noise2D } from '@remotion/noise';
 import TL from './d3.timeline.json';
 import EV from './d3.events.json';
 import { C, INTER, MONO, EOUT, EIN, ramp, pop, Cam, Scene, Caption, StageGround, GlassGround, SplitGround, WarmGround } from '../fx/kit.jsx';
-import { BlueprintGround, HairlineFrame, Seq, CommentBox, Ghost, At, look, Pic } from '../fx/ui.jsx';
+import { BlueprintGround, HairlineFrame, Seq, CommentBox, ScanCta, At, look, Pic } from '../fx/ui.jsx';
 
 const S = Object.fromEntries(TL.scenes.map((s) => [s.key, s]));
 const useAbs = (base) => useCurrentFrame() + base;
@@ -55,11 +55,12 @@ const Table = () => {
         {/* 145 lands on the table, then gives way to the one tile */}
         {F >= EV.n145 - 2 && out145 < 1 && <At x={540} y={884} s={(0.5 + 0.5 * s145) * (1 - out145)} o={Math.min(1, s145 * 1.5)}><Pic src="num-145-ceramic" h={300} /></At>}
         {/* 14 heads the columns; each column wears a number */}
-        {F >= EV.n14 - 2 && <At x={540} y={590 - (1 - s14) * 80} s={0.5 + 0.5 * s14} o={Math.min(1, s14 * 1.5)}><Pic src="num-14-ceramic" h={220} /></At>}
         {Array.from({ length: 14 }).map((_, k) => <div key={k} style={{ position: 'absolute', left: 137 + k * 62 - 30, width: 60, top: 1290, textAlign: 'center', fontFamily: MONO, fontWeight: 700, fontSize: 19, color: 'rgba(200,225,255,.6)', opacity: ramp(F, EV.n14 + k, EV.n14 + k + 8) }}>{k + 1}</div>)}
         <At x={137} y={780 - (1 - c1) * 30} o={c1}><div style={{ padding: '10px 20px', borderRadius: 99, background: C.blue, color: '#fff', fontFamily: MONO, fontWeight: 700, fontSize: 24, letterSpacing: '0.14em', whiteSpace: 'nowrap', transform: 'translateX(60px)' }}>FIX FIRST</div></At>
         <At x={943} y={820 - (1 - c2) * 30} o={c2}><div style={{ padding: '10px 20px', borderRadius: 99, border: '2px dashed rgba(200,225,255,.8)', color: 'rgba(225,235,255,.95)', fontFamily: MONO, fontWeight: 700, fontSize: 24, letterSpacing: '0.14em', whiteSpace: 'nowrap', transform: 'translateX(-110px)' }}>COULDN'T CHECK</div></At>
       </Cam>
+      {/* rev 3: 14 is screen-fixed at the head of the frame, so it stays centred while the camera tracks the columns */}
+      {F >= EV.n14 - 2 && <At x={540} y={420 - (1 - s14) * 60} s={0.5 + 0.5 * s14} o={Math.min(1, s14 * 1.5) * (1 - ramp(F, E - 14, E, 0, 1))}><Pic src="num-14-ceramic" h={190} /></At>}
       <HairlineFrame labels={[{ text: 'SHEET 01', pos: { left: 132, top: 170 } }, { text: '145 → 14 → 1', pos: { right: 132, top: 170 } }]} o={ramp(F, 20, 40)} />
     </AbsoluteFill>
   );
@@ -166,13 +167,12 @@ const Cta = () => {
   const sc = S.cta, F = useAbs(sc.from - 10);
   const box = pop(F, sc.from + 2, 30, { damping: 18, stiffness: 110 });
   const loop = ramp(F, EV.loop_from, TL.frames, 0, 1);
-  const keys = [[sc.from - 10, look(540, 840, 1.4)], [EV.reply + 10, look(540, 820, 1.22)], [TL.frames, look(540, 820, 1.16)]];
+  const keys = [[sc.from - 10, look(540, 760, 1.25)], [EV.scan_letters[3] + 6, look(540, 860, 1.05)], [TL.frames, look(540, 860, 1.0)]];
   return (
     <AbsoluteFill>
       <WarmGround />
-      <Cam keys={keys} at={F} drift={0.6} seed="cta">
-        <Ghost text="SCAN" f={F} at={EV.scan_letters} top={380} />
-        <At x={540} y={900 + (1 - box) * 200} s={0.92 + 0.08 * box} o={box}><CommentBox f={F} letters={EV.scan_letters} reply={EV.reply} /></At>
+      <Cam keys={keys} at={F} drift={0.3} seed="cta">
+        <ScanCta f={F} from={sc.from} letters={EV.scan_letters} reply={EV.reply} ease={(x) => pop(x, EV.scan_letters[3] + 4, 30, { damping: 16, stiffness: 120 })} />
       </Cam>
       <AbsoluteFill style={{ opacity: loop }}><BlueprintGround /></AbsoluteFill>
     </AbsoluteFill>

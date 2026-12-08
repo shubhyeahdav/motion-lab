@@ -6,9 +6,11 @@ code parts live in `src/fx/`.
 ## 3D heroes (`public/hero/`, RGBA PNG)
 | Asset | Made by | Use |
 |---|---|---|
-| `num-*-ceramic.png`, `num-*-ink.png` (145, 14, 1, 0, 8) | `blender/heroes.py` | numbers that land on a beat |
+| `num-*-ceramic.png`, `num-*-ink.png` (145, 14, 1, 0, 8) | `blender/heroes.py` (v3: thin, 0.06 extrude, satin, studio HDRI) | numbers that land on a beat |
 | `num-25plus-ceramic.png`, `num-13plus-ceramic.png` | `blender/promo_kit.py nums` | proof numbers |
-| `coin-tick.png`, `coin-cross.png`, `vs-badge.png` | `blender/heroes.py coins` | verdict badges |
+| `coin-tick.png`, `coin-cross.png`, `vs-badge.png` | `blender/heroes.py coins` (v3: half depth) | verdict badges |
+| `one-turn/` (48 frames) | `blender/turntables.py` (v3: thin 1 settles at −8°) | the one answer |
+| street plates `public/longform/lf-*.png` (16:9) | `blender/longform/street.py` | long-form 59 street, mock-up stage |
 | `key-s.png`, `key-c.png`, `key-a.png`, `key-n.png` | `blender/promo_kit.py keys` | comment-keyword CTA; any letter: `keycap('X', 'key-x')` |
 | `tag-fixed.png` | `blender/promo_kit.py tag` | fixed price, agreed first |
 | `one-turn/` (48 frames) | `blender/turntables.py one` | the "1" turning into its spotlight |
@@ -28,6 +30,8 @@ code parts live in `src/fx/`.
 The v1 glossy pieces above stay for reference; prefer the calm set in launch work.
 
 Play a sequence with `<Seq name count start f loop size />` from `src/fx/ui.jsx`.
+
+Shared CTA: `ScanCta` in `src/fx/ui.jsx` (graphite key row + comment box), used by A2, D3, E1 and X-Ray.
 
 ## Grounds
 - `src/fx/kit.jsx`: night, paper, stage, glass, split, warm.

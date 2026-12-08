@@ -4,7 +4,7 @@
 # The camera stays still; the object moves (premium product-render rule).
 import bpy, sys, os, math
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from heroes import reset, rig, camera_on, bevel, text, mat, CERAMIC, OUT  # noqa: E402
+from heroes import reset, rig, camera_on, bevel, text, mat, CERAMIC, OUT, studio_light, THIN  # noqa: E402
 
 ARGS = sys.argv[sys.argv.index('--') + 1:]
 TEST = 'test' in ARGS
@@ -28,12 +28,12 @@ def key(o, f, rot):
 
 # D3: the ceramic "1" turns from edge-on to facing, overshoots a little and settles (anticipation, settle).
 def one():
-    reset()
-    t = text('1', 1.0, 0.22, 0.026, CERAMIC())
+    reset(); studio_light()
+    t = text('1', 1.0, THIN['extrude'], THIN['bev'], CERAMIC())
     piv = bpy.data.objects.new('piv', None); bpy.context.collection.objects.link(piv); t.parent = piv
     span = camera_on([t], 0.5)
     rig(span)
-    key(piv, 0, (6, 0, -88)); key(piv, 22, (6, 0, -6)); key(piv, 30, (6, 0, -18)); key(piv, 47, (6, 0, -13))
+    key(piv, 0, (4, 0, -88)); key(piv, 22, (4, 0, -4)); key(piv, 30, (4, 0, -11)); key(piv, 47, (4, 0, -8))
     sequence('one-turn', 48)
 
 # E1: a paper envelope with a blue seal that tumbles through the air (one full loop, so it can repeat).

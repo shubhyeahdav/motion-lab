@@ -96,45 +96,60 @@ def text(body, size=1.0, extrude=0.16, bev=0.022, m=None):
     if m: o.data.materials.append(m)
     return o
 
+HDRI = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'hdri', 'studio_small_09_1k.hdr')
+
+def studio_light(strength=0.7, exposure=-1.15):
+    """v3 look: real studio HDRI (Poly Haven, CC0) instead of the dark world, softer contrast."""
+    sc = bpy.context.scene
+    sc.view_settings.look = 'AgX - Base Contrast'; sc.view_settings.exposure = exposure
+    nt = sc.world.node_tree; bg = next(n for n in nt.nodes if n.type == 'BACKGROUND')
+    env = nt.nodes.new('ShaderNodeTexEnvironment'); env.image = bpy.data.images.load(HDRI)
+    nt.links.new(env.outputs['Color'], bg.inputs['Color']); bg.inputs['Strength'].default_value = strength
+
+# v3: thin, calm 3D. Shallow extrusion (6 percent of the glyph height), a small bevel, satin coat,
+# a three-quarter turn of only 8 degrees, so the type reads as type and the depth is a hint, not a block.
+THIN = dict(extrude=0.06, bev=0.011)
+
 def render(name):
     bpy.context.scene.render.filepath = os.path.join(OUT, name + '.png')
     bpy.ops.render.render(write_still=True); print('RENDERED', name)
 
-CERAMIC = lambda: mat('ceramic', '#F4F7FB', 0.22, 0, 0.6)
-INK = lambda: mat('ink', '#0A1628', 0.2, 0, 1.0)
+CERAMIC = lambda: mat('ceramic', '#F4F7FB', 0.3, 0, 0.25)
+INK = lambda: mat('ink', '#0A1628', 0.3, 0, 0.35)
 CHROME = lambda: mat('chrome', '#B6C0CE', 0.16, 1.0)
 
 def coin(face_hex, glyph, name):
     sc = reset()
-    bpy.ops.mesh.primitive_cylinder_add(vertices=128, radius=1, depth=0.22, rotation=(math.radians(90), 0, 0))
-    d = bpy.context.object; d.data.materials.append(mat('face', face_hex, 0.24, 0, 1.0)); bevel(d, 0.05)
-    bpy.ops.mesh.primitive_torus_add(major_radius=1.0, minor_radius=0.075, major_segments=128, minor_segments=24, rotation=(math.radians(90), 0, 0))
+    bpy.ops.mesh.primitive_cylinder_add(vertices=128, radius=1, depth=0.1, rotation=(math.radians(90), 0, 0))
+    d = bpy.context.object; d.data.materials.append(mat('face', face_hex, 0.32, 0, 0.3)); bevel(d, 0.03)
+    bpy.ops.mesh.primitive_torus_add(major_radius=1.0, minor_radius=0.035, major_segments=128, minor_segments=24, rotation=(math.radians(90), 0, 0))
     r = bpy.context.object; r.data.materials.append(CHROME())
     objs = [d, r]
     if glyph == 'VS':
-        t = text('VS', 0.95, 0.08, 0.018, CERAMIC()); t.location = (0, -0.13, -0.04); objs.append(t)
+        t = text('VS', 0.95, 0.03, 0.008, CERAMIC()); t.location = (0, -0.07, -0.04); objs.append(t)
     else:
         bars = [((-0.2, -0.06), 0.42, 45), ((0.16, 0.12), 0.78, -50)] if glyph == 'tick' else [((0, 0), 1.0, 45), ((0, 0), 1.0, -45)]
         for (x, z), ln, ang in bars:
-            bpy.ops.mesh.primitive_cube_add(size=1, location=(x, -0.16, z), rotation=(0, math.radians(ang), 0))
-            b = bpy.context.object; b.scale = (ln, 0.1, 0.17); bpy.ops.object.transform_apply(scale=True)
-            bevel(b, 0.035); b.data.materials.append(CERAMIC()); objs.append(b)
+            bpy.ops.mesh.primitive_cube_add(size=1, location=(x, -0.07, z), rotation=(0, math.radians(ang), 0))
+            b = bpy.context.object; b.scale = (ln, 0.04, 0.17); bpy.ops.object.transform_apply(scale=True)
+            bevel(b, 0.015); b.data.materials.append(CERAMIC()); objs.append(b)
     piv = bpy.data.objects.new('pivot', None); bpy.context.collection.objects.link(piv)
     for o in objs: o.parent = piv
-    piv.rotation_euler = (math.radians(14), 0, math.radians(-18))  # a badge that just landed, not flat-on
-    rig(camera_on(objs, 0.74)); render(name)
+    piv.rotation_euler = (math.radians(8), 0, math.radians(-10))  # a badge that just landed, not flat-on
+    studio_light(); rig(camera_on(objs, 0.74)); render(name)
 
-def word(body, m, name, yaw=-15, pitch=7):
-    sc = reset()
-    t = text(body, 1.0, 0.22, 0.026, m())
+def word(body, m, name, yaw=-8, pitch=4):
+    sc = reset(); studio_light()
+    t = text(body, 1.0, THIN['extrude'], THIN['bev'], m())
     t.rotation_euler = (math.radians(90 + pitch), 0, math.radians(yaw))
     rig(camera_on([t], 0.86)); render(name)
 
 if __name__ == '__main__':
     if 'coins' in sys.argv: coin('#2563EB', 'VS', 'vs-badge'); coin('#20B27A', 'tick', 'coin-tick'); coin('#E43018', 'cross', 'coin-cross')
     for n in ['145', '14', '1', '0', '8']:
-        word(n, CERAMIC, f'num-{n}-ceramic', yaw=-14, pitch=6)
-        word(n, INK, f'num-{n}-ink', yaw=-14, pitch=6)
+        word(n, CERAMIC, f'num-{n}-ceramic')
+        word(n, INK, f'num-{n}-ink')
+    if 'd5' not in sys.argv: sys.exit(0)
     RED = lambda: mat('red', '#E43018', 0.22, 0, 1.0)
     for w, m in [('FINE.', CERAMIC), ('NO PRICE.', RED), ('NO PHONE.', RED), ('NO PROOF.', RED), ('SOMEONE', CERAMIC), ('ELSE.', CERAMIC), ('SCAN.', CERAMIC)]:
         word(w, m, 'd5-' + w.strip('.').replace(' ', '-').lower())

@@ -6,7 +6,7 @@ import { noise2D } from '@remotion/noise';
 import TL from './e1.timeline.json';
 import EV from './e1.events.json';
 import { C, INTER, MONO, EOUT, EIN, ramp, pop, Cam, camAt, Scene, Caption, NightGround, PaperGround, SplitGround, WarmGround } from '../fx/kit.jsx';
-import { BlueprintGround, SlateGround, HairlineFrame, Seq, CommentBox, Ghost, At, look, Pic, Env, Folder } from '../fx/ui.jsx';
+import { BlueprintGround, SlateGround, HairlineFrame, Seq, CommentBox, ScanCta, At, look, Pic, Env, Folder } from '../fx/ui.jsx';
 
 const S = Object.fromEntries(TL.scenes.map((s) => [s.key, s]));
 const useAbs = (base) => useCurrentFrame() + base;
@@ -186,13 +186,12 @@ const Cta = () => {
   const sc = S.cta, F = useAbs(sc.from - 10);
   const box = pop(F, sc.from + 2, 30, { damping: 18, stiffness: 110 });
   const loop = ramp(F, EV.loop_from, TL.frames, 0, 1);
-  const keys = [[sc.from - 10, look(540, 840, 1.4)], [EV.reply + 10, look(540, 820, 1.22)], [TL.frames, look(540, 820, 1.16)]];
+  const keys = [[sc.from - 10, look(540, 760, 1.25)], [EV.scan_letters[3] + 6, look(540, 860, 1.05)], [TL.frames, look(540, 860, 1.0)]];
   return (
     <AbsoluteFill>
       <WarmGround />
-      <Cam keys={keys} at={F} drift={0.6} seed="cta">
-        <Ghost text="SCAN" f={F} at={EV.scan_letters} top={380} />
-        <At x={540} y={900 + (1 - box) * 200} s={0.92 + 0.08 * box} o={box}><CommentBox f={F} letters={EV.scan_letters} reply={EV.reply} /></At>
+      <Cam keys={keys} at={F} drift={0.3} seed="cta">
+        <ScanCta f={F} from={sc.from} letters={EV.scan_letters} reply={EV.reply} ease={(x) => pop(x, EV.scan_letters[3] + 4, 30, { damping: 16, stiffness: 120 })} />
       </Cam>
       <AbsoluteFill style={{ opacity: loop }}><PaperGround /></AbsoluteFill>
     </AbsoluteFill>

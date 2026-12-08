@@ -5,7 +5,7 @@ import { AbsoluteFill, Sequence, useCurrentFrame } from 'remotion';
 import TL from './xray.timeline.json';
 import EV from './xray.events.json';
 import { C, INTER, MONO, SERIF, EOUT, EIN, ramp, pop, Cam, Scene, Caption, PaperGround, GlassGround, WarmGround } from '../fx/kit.jsx';
-import { HairlineFrame, Seq, CommentBox, At, look, Pic } from '../fx/ui.jsx';
+import { HairlineFrame, Seq, CommentBox, ScanCta, At, look, Pic } from '../fx/ui.jsx';
 import { StudioGround, AuroraGround, BrowserChrome, SitePage, PAGE, KeyRow, swing } from '../fx/promo.jsx';
 
 const S = Object.fromEntries(TL.scenes.map((s) => [s.key, s]));
@@ -194,10 +194,7 @@ const Cta = () => {
     <AbsoluteFill>
       <WarmGround />
       <Cam keys={keys} at={F} drift={0.3} seed="cta">
-        <At x={540} y={650} o={ramp(F, sc.from - 2, sc.from + 10)} s={0.96 + 0.04 * ramp(F, sc.from - 2, sc.from + 14, 0, 1, EOUT)}><Seq name="key-row" count={24} start={EV.scan_letters[0] - 3} f={F} size={980} style={{ height: 466, WebkitMaskImage: 'linear-gradient(90deg, transparent 0%, #000 6%, #000 94%, transparent 100%), linear-gradient(180deg, transparent 0%, #000 16%, #000 62%, transparent 92%)', maskImage: 'linear-gradient(90deg, transparent 0%, #000 6%, #000 94%, transparent 100%), linear-gradient(180deg, transparent 0%, #000 16%, #000 62%, transparent 92%)', WebkitMaskComposite: 'source-in', maskComposite: 'intersect' }} /></At>
-        {F >= EV.scan_letters[3] && <At x={540} y={1080 + (1 - box) * 160} s={0.84} o={Math.min(1, box * 1.5)}>
-          <CommentBox f={F} letters={EV.scan_letters} reply={EV.reply} replyText="Sent. Free, about a minute." />
-        </At>}
+        <ScanCta f={F} from={sc.from} letters={EV.scan_letters} reply={EV.reply} ease={() => box} />
       </Cam>
       <AbsoluteFill style={{ opacity: loop }}><StudioGround /></AbsoluteFill>
     </AbsoluteFill>

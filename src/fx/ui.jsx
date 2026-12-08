@@ -72,8 +72,8 @@ export const HairlineFrame = ({ labels = [], o = 1, dark = true }) => {
 };
 
 // Plays a Blender PNG sequence (public/hero/<name>/f_0000.png ...). loop or hold the last frame.
-export const Seq = ({ name, count, start = 0, f, loop = false, size, style }) => {
-  let i = Math.floor(f - start);
+export const Seq = ({ name, count, start = 0, f, loop = false, size, style, rate = 1 }) => {
+  let i = Math.floor((f - start) * rate);
   i = loop ? ((i % count) + count) % count : Math.max(0, Math.min(count - 1, i));
   return <Img src={staticFile(`hero/${name}/f_${String(i).padStart(4, '0')}.png`)} style={{ width: size, height: size, ...style }} />;
 };
@@ -134,3 +134,24 @@ export const Folder = ({ w = 260, color = '#6E9BFF', back = '#3F6FD8', open = 0,
     {label && <div style={{ position: 'absolute', left: 0, right: 0, top: '100%', marginTop: 18, textAlign: 'center', fontFamily: MONO, fontWeight: 700, fontSize: 26, letterSpacing: '0.2em', color: labelColor }}>{label}</div>}
   </div>
 );
+
+// Shared call to action (rev 3): the graphite key row (Blender, studio HDRI) presses S, C, A, N on the typed letters,
+// then the comment box rises below it. The sequence is retimed so each key bottoms out on its letter's frame.
+const KEY_MASK = 'linear-gradient(90deg, transparent 0%, #000 6%, #000 94%, transparent 100%), linear-gradient(180deg, transparent 0%, #000 16%, #000 62%, transparent 92%)';
+export const KeyRow3D = ({ f, letters, size = 980 }) => {
+  const gap = letters[1] - letters[0], rate = 4 / gap;
+  return <Seq name="key-row" count={24} start={letters[0] - 3 / rate} rate={rate} f={f} size={size}
+    style={{ height: size * 0.475, WebkitMaskImage: KEY_MASK, maskImage: KEY_MASK, WebkitMaskComposite: 'source-in', maskComposite: 'intersect' }} />;
+};
+export const ScanCta = ({ f, from, letters, reply, replyText = 'Sent. Free, about a minute.', ease }) => {
+  const kr = Math.min(1, Math.max(0, (f - (from - 2)) / 12));
+  const bx = ease(f);
+  return (
+    <>
+      <At x={540} y={650} o={kr} s={0.96 + 0.04 * kr}><KeyRow3D f={f} letters={letters} /></At>
+      {f >= letters[3] && <At x={540} y={1080 + (1 - bx) * 160} s={0.84} o={Math.min(1, bx * 1.5)}>
+        <CommentBox f={f} letters={letters} reply={reply} replyText={replyText} />
+      </At>}
+    </>
+  );
+};

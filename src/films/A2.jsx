@@ -5,6 +5,7 @@ import { AbsoluteFill, Img, Sequence, interpolate, staticFile, useCurrentFrame }
 import { noise2D } from '@remotion/noise';
 import TL from './a2.timeline.json';
 import EV from './a2.events.json';
+import { ScanCta } from '../fx/ui.jsx';
 import { C, INTER, MONO, SERIF, EIO, EOUT, EIN, ramp, pop, Cam, Scene, Caption, NightGround, PaperGround, StageGround, GlassGround, SplitGround, WarmGround } from '../fx/kit.jsx';
 
 const S = Object.fromEntries(TL.scenes.map((s) => [s.key, s]));
@@ -71,7 +72,7 @@ const BakedCard = ({ pix = 0, dim = 1, label = true }) => {
     </div>
   );
 };
-const Hero = ({ src, h, style }) => <Img src={staticFile(`hero/${src}.png`)} style={{ height: h, position: 'absolute', ...style }} />;
+const Hero = ({ src, h }) => <Img src={staticFile(`hero/${src}.png`)} style={{ height: h, position: 'absolute', left: 0, top: 0, transform: 'translate(-50%,-50%)' }} />;
 // placed in world space, centred on (x, y)
 const At = ({ x, y, z = 0, rx = 0, ry = 0, s = 1, o = 1, blur = 0, children }) => (
   <div style={{ position: 'absolute', left: x, top: y, transform: `translate(-50%,-50%) translateZ(${z}px) rotateX(${rx}deg) rotateY(${ry}deg) scale(${s})`, opacity: o, filter: blur ? `blur(${blur}px)` : 'none', transformStyle: 'preserve-3d' }}>{children}</div>
@@ -129,13 +130,12 @@ const Read = () => {
       <PaperGround />
       <Cam keys={keys} at={F} seed="read">
         {/* type behind the objects, at half depth */}
-        <div style={{ position: 'absolute', left: -200, right: -200, top: 500, textAlign: 'center', fontFamily: INTER, fontWeight: 900, fontSize: 360, letterSpacing: '-0.06em', color: 'rgba(37,99,235,.09)', transform: `translateX(${(F - sc.from) * -0.4}px)` }}>READS</div>
         <At x={300} y={960} ry={4}><PlainCard hl={hl} /></At>
         <At x={790} y={960} ry={-4}><BakedCard pix={pix} /></At>
         {beam(300, beamL, 'rgba(37,99,235,.9)')}
         {beam(790, beamR, 'rgba(228,48,24,.85)')}
         {pix > 0.5 && <At x={790} y={960} s={0.6 + 0.4 * pix}><div style={{ fontFamily: INTER, fontWeight: 900, fontSize: 200, color: C.red, textShadow: '6px 0 rgba(0,180,255,.6), -6px 0 rgba(255,0,80,.6)', transform: `translateX(${noise2D('q', F / 3, 0) * 8 * (F < EV.baked_fail + 16)}px)` }}>?</div></At>}
-        {F >= EV.vs_drop - 4 && <At x={545} y={960 - (1 - vs) * 500} s={0.4 + 0.6 * vs} r={0}><Hero src="vs-badge" h={240} style={{ left: -122, top: -120 }} /></At>}
+        {F >= EV.vs_drop - 4 && <At x={545} y={960 - (1 - vs) * 500} s={0.4 + 0.6 * vs} r={0}><Hero src="vs-badge" h={240} /></At>}
       </Cam>
     </AbsoluteFill>
   );
@@ -157,10 +157,10 @@ const Named = () => {
         <At x={300} y={1010} s={1 - shrink * 0.98} o={1 - shrink * 0.2}><div style={{ borderRadius: interpolate(shrink, [0, 1], [28, 300]), overflow: 'hidden' }}><PlainCard glow={ramp(F, EV.named - 2, EV.named + 10)} label={false} /></div></At>
         <At x={790} y={1010} z={-260 * dimR} s={1 - 0.12 * dimR} o={(1 - 0.82 * dimR) * (1 - shrink)} blur={dimR * 3}><BakedCard label={false} /></At>
         {/* the scoreboard: 1 to 0, landing on "named" */}
-        <At x={300} y={560 - (1 - one) * 120} s={0.6 + 0.4 * one} o={Math.min(1, one * 1.5) * (1 - shrink)}><Hero src="num-1-ceramic" h={260} style={{ left: -78, top: -130 }} /></At>
-        <At x={790} y={560} o={ramp(F, EV.named + 4, EV.named + 14) * (1 - dimR * 0.6) * (1 - shrink)}><Hero src="num-0-ink" h={260} style={{ left: -104, top: -130 }} /></At>
-        <At x={470} y={760} s={tick} o={1 - shrink}><Hero src="coin-tick" h={130} style={{ left: -66, top: -65 }} /></At>
-        <At x={960} y={760} s={cross} o={1 - shrink}><Hero src="coin-cross" h={130} style={{ left: -66, top: -65 }} /></At>
+        <At x={340} y={500 - (1 - one) * 120} s={0.6 + 0.4 * one} o={Math.min(1, one * 1.5) * (1 - shrink)}><Hero src="num-1-ceramic" h={260} /></At>
+        <At x={740} y={500} o={ramp(F, EV.named + 4, EV.named + 14) * (1 - dimR * 0.6) * (1 - shrink)}><Hero src="num-0-ink" h={260} /></At>
+        <At x={470} y={720} s={tick} o={1 - shrink}><Hero src="coin-tick" h={130} /></At>
+        <At x={900} y={720} s={cross} o={1 - shrink}><Hero src="coin-cross" h={130} /></At>
         {glitch && <At x={790} y={1010} r={0}>{['rgba(0,200,255,.7)', 'rgba(255,0,90,.7)', '#fff'].map((c, i) => (
           <div key={i} style={{ position: i ? 'absolute' : 'relative', left: 0, top: 0, fontFamily: MONO, fontWeight: 700, fontSize: 64, letterSpacing: '0.04em', color: c, whiteSpace: 'nowrap', transform: `translate(${(i - 1) * noise2D('u' + i, F, 0) * 14}px, ${noise2D('v' + i, F, 1) * 4}px)`, clipPath: `inset(${(F * 7 + i * 20) % 50}% 0 ${(F * 3) % 30}% 0)` }}>UNREADABLE</div>
         ))}</At>}
@@ -198,9 +198,9 @@ const Check = () => {
           {sweep > 0 && sweep < 360 && <line x1={RING.x} y1={RING.y} x2={RING.x + (RING.r - 40) * Math.sin(sweep * Math.PI / 180)} y2={RING.y - (RING.r - 40) * Math.cos(sweep * Math.PI / 180)} stroke={C.amber} strokeWidth="8" strokeLinecap="round" filter="url(#glow)" />}
         </svg>
         {grow < 0.9 && <div style={{ position: 'absolute', left: RING.x - 30, top: RING.y - 30, width: 60, height: 60, borderRadius: 99, background: '#fff', opacity: 1 - grow, boxShadow: '0 0 60px #9AB8FF' }} />}
-        <At x={540} y={RING.y - 30 - swap * 150} s={(0.5 + 0.5 * n145) * (1 - swap * 0.5)} o={Math.min(1, n145 * 1.4) * (1 - split)}><Hero src="num-145-ceramic" h={230} style={{ left: -224, top: -115 }} /></At>
+        <At x={540} y={RING.y - 30 - swap * 150} s={(0.5 + 0.5 * n145) * (1 - swap * 0.5)} o={Math.min(1, n145 * 1.4) * (1 - split)}><Hero src="num-145-ceramic" h={230} /></At>
         <At x={540} y={RING.y + 118 - swap * 90} o={ramp(F, EV.n145 + 4, EV.n145 + 12) * (1 - swap) * (1 - split)}><div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 30, letterSpacing: '0.2em', color: 'rgba(255,255,255,.7)' }}>CHECKS</div></At>
-        <At x={540} y={RING.y + 60} s={0.5 + 0.5 * n14} o={Math.min(1, n14 * 1.4) * (1 - split)}><Hero src="num-14-ceramic" h={200} style={{ left: -138, top: -100 }} /></At>
+        <At x={540} y={RING.y + 60} s={0.5 + 0.5 * n14} o={Math.min(1, n14 * 1.4) * (1 - split)}><Hero src="num-14-ceramic" h={200} /></At>
         <At x={540} y={RING.y + 190} o={ramp(F, EV.n14 + 6, EV.n14 + 14) * (1 - split)}><div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 30, letterSpacing: '0.2em', color: 'rgba(255,255,255,.7)', whiteSpace: 'nowrap' }}>QUESTIONS · ~1 MIN</div></At>
         {/* which side: the two halves are labelled by what they hold */}
         <At x={540 - 200 * split} y={RING.y} o={split}><div style={{ width: 22, height: 22, borderRadius: 99, background: '#fff', boxShadow: '0 0 40px #fff' }} /></At>
@@ -234,35 +234,12 @@ const Cta = () => {
   const typed = EV.scan_letters.filter((f) => F >= f).length;
   const sent = F >= EV.reply - 6, reply = pop(F, EV.reply, 30, { damping: 14, stiffness: 140 });
   const loop = ramp(F, EV.loop_from, TL.frames, 0, 1, EIO);
-  const keys = [[sc.from - 10, look(540, 840, 1.4)], [EV.reply + 10, look(540, 820, 1.22)], [TL.frames, look(540, 820, 1.16)]];
+  const keys = [[sc.from - 10, look(540, 760, 1.25)], [EV.scan_letters[3] + 6, look(540, 860, 1.05)], [TL.frames, look(540, 860, 1.0)]];
   return (
     <AbsoluteFill>
       <WarmGround />
-      <Cam keys={keys} at={F} drift={0.6} seed="cta">
-        {/* SCAN sits behind the box in big type, letters arriving with the typing */}
-        <div style={{ position: 'absolute', left: 0, right: 0, top: 380, textAlign: 'center', fontFamily: INTER, fontWeight: 900, fontSize: 250, letterSpacing: '-0.04em', color: 'rgba(37,99,235,.14)' }}>
-          {'SCAN'.split('').map((ch, i) => <span key={i} style={{ display: 'inline-block', opacity: ramp(F, EV.scan_letters[i] - 2, EV.scan_letters[i] + 6), transform: `translateY(${(1 - ramp(F, EV.scan_letters[i] - 2, EV.scan_letters[i] + 8, 0, 1, EOUT)) * 60}px)` }}>{ch}</span>)}
-        </div>
-        <At x={540} y={900 + (1 - box) * 200} s={0.92 + 0.08 * box} o={box}>
-          <div style={{ width: 880, borderRadius: 40, background: 'rgba(255,255,255,.9)', boxShadow: '0 50px 120px rgba(60,40,20,.25)', padding: '34px 40px 40px', boxSizing: 'border-box', fontFamily: INTER, color: C.ink }}>
-            <div style={{ textAlign: 'center', fontWeight: 800, fontSize: 30, marginBottom: 30 }}>Comments</div>
-            <div style={{ display: 'flex', gap: 20, alignItems: 'center', opacity: 0.45, filter: 'blur(3px)', marginBottom: 30 }}>
-              <div style={{ width: 64, height: 64, borderRadius: 99, background: '#D7CFC2' }} /><div style={{ flex: 1 }}><div style={{ width: '40%', height: 16, borderRadius: 9, background: '#CFC6B8', marginBottom: 12 }} /><div style={{ width: '75%', height: 16, borderRadius: 9, background: '#E2DBD0' }} /></div>
-            </div>
-            {sent && <div style={{ display: 'flex', gap: 20, alignItems: 'flex-start', marginBottom: 30, transform: `translateY(${(1 - reply) * 30}px)`, opacity: Math.min(1, reply * 1.6) }}>
-              <div style={{ width: 64, height: 64, flex: 'none', borderRadius: 99, background: 'conic-gradient(from 200deg,#6E9BFF,#2563EB,#9AB8FF,#6E9BFF)' }} />
-              <div><div style={{ fontWeight: 800, fontSize: 26, marginBottom: 6 }}>the check</div><div style={{ fontWeight: 500, fontSize: 32 }}>Sent. It takes about a minute.</div></div>
-            </div>}
-            <div style={{ display: 'flex', alignItems: 'center', gap: 20, padding: '20px 24px', borderRadius: 99, border: '2px solid #E4DDD2', background: '#fff' }}>
-              <div style={{ width: 56, height: 56, borderRadius: 99, background: 'linear-gradient(135deg,#FFB38A,#F0806A)' }} />
-              <div style={{ flex: 1, fontWeight: 900, fontSize: 52, letterSpacing: '0.08em' }}>
-                {typed ? 'SCAN'.slice(0, typed) : <span style={{ fontWeight: 500, fontSize: 32, letterSpacing: 0, color: '#A39B8E' }}>Add a comment…</span>}
-                {!sent && typed > 0 && <span style={{ display: 'inline-block', width: 4, height: 48, marginLeft: 6, verticalAlign: -6, background: C.blue, opacity: F % 16 < 9 ? 1 : 0 }} />}
-              </div>
-              <div style={{ fontWeight: 800, fontSize: 30, color: typed === 4 ? C.blue : '#C9C1B4' }}>Post</div>
-            </div>
-          </div>
-        </At>
+      <Cam keys={keys} at={F} drift={0.3} seed="cta">
+        <ScanCta f={F} from={sc.from} letters={EV.scan_letters} reply={EV.reply} ease={(x) => pop(x, EV.scan_letters[3] + 4, 30, { damping: 16, stiffness: 120 })} />
       </Cam>
       {/* loop seam: the end returns to the hook's night */}
       <AbsoluteFill style={{ opacity: loop }}><NightGround /></AbsoluteFill>

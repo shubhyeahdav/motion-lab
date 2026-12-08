@@ -62,3 +62,10 @@ Rules this repo works to. Each one names where it came from. New rules are added
     toys spinning on loops read as decoration. Play once, settle, hold.
 22. **Numbers are type, not objects.** A large typeset count is cleaner than a 3D numeral and never fights the caption.
 23. **Shadow-catcher planes have edges.** Fade the PNG's edges in CSS or the plane shows as a grey box.
+24. **Thin extrusion reads as premium.** At 0.06 depth with a small bevel, a numeral is a satin object that sits
+    on the page; at full depth it is a toy. Keep one key pose and let it settle, no turntables.
+25. **One CTA component, four films.** A shared ending keeps the series consistent and a fix lands everywhere.
+26. **Exits need anticipation.** A few frames of counter-motion before a push or whip makes the cut feel intended.
+27. **`transform_apply(scale=True)` also applies location and rotation** in Blender, because their defaults are
+    True. Pass `location=False, rotation=False` or objects jump to the origin.
+28. **Text that matters belongs in screen space** when the camera tracks; otherwise it drifts to the edge.
