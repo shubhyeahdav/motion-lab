@@ -18,7 +18,7 @@ Rules this repo works to. Each one names where it came from. New rules are added
 7. **Hook motion is either very calm or very busy,** never medium. Calm hooks (0.1–0.8) rely on a question or a typed
    line; busy hooks (7–37) rely on cuts. Pick one on purpose.
 
-## From the Addeity films (Nov–Dec 2026)
+## From the company films (Nov–Dec 2026)
 13. **Measure the layout, don't eyeball it.** A probe logs every text box per frame; a check fails on text under
     Instagram's own interface (top 220, bottom 420, the right buttons) or on text over text, shown twice in a row.
     It caught captions and headlines our eyes had passed.

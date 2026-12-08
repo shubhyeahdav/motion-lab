@@ -81,7 +81,7 @@ const EndCard = ({ lt }) => {
     <AbsoluteFill style={{ background: 'radial-gradient(900px 900px at 50% 40%, #1c2130, #06070a 80%)', opacity: p, transform: `scale(${1.04 - 0.04 * Math.min(1, lt / 3)})` }}>
       <Headline lt={lt} lines={['SEE IF YOUR', 'WEBSITE IS UP', <span style={{ color: '#FF6A4D' }}>TO STANDARD.</span>]} size={128} top={300} />
       <div style={{ position: 'absolute', left: 0, right: 0, top: 800, textAlign: 'center', fontFamily: F.lux, fontStyle: 'italic', fontSize: 64, color: '#ffffffcc' }}>The free website check,</div>
-      <div style={{ position: 'absolute', left: 190, top: 910, width: 700, padding: '30px 0', borderRadius: 30, background: SIG, color: '#fff', textAlign: 'center', fontFamily: F.cond, fontSize: 104, boxShadow: `0 30px 60px ${SIG}55` }}>ADDEITY.COM</div>
+      <div style={{ position: 'absolute', left: 190, top: 910, width: 700, padding: '30px 0', borderRadius: 30, background: SIG, color: '#fff', textAlign: 'center', fontFamily: F.cond, fontSize: 104, boxShadow: `0 30px 60px ${SIG}55` }}>the company site</div>
       <div style={{ position: 'absolute', left: 0, right: 0, top: 1120, textAlign: 'center', fontFamily: F.lux, fontStyle: 'italic', fontSize: 40, color: '#ffffff88' }}>next: a volunteer’s website</div>
       <div style={{ position: 'absolute', left: 390, top: 1210, width: 300, padding: '14px 0', borderRadius: 18, background: C.paper, display: 'flex', justifyContent: 'center' }}><Img src={staticFile('logo.png')} style={{ width: 260 }} /></div>
     </AbsoluteFill>

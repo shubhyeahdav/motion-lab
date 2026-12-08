@@ -1,6 +1,6 @@
 # Blender sets for "Addy reads your website": a small night stage with a velvet curtain and one spotlight (for Addy),
 # and the founder's corner with a desk drawn as a separate front plate (alpha) so he sits behind it.
-# blender -b -P blender/addeity_sets_reads.py      -> public/reads/*.png  (1080x1920, EEVEE)
+# blender -b -P blender/brand_sets_reads.py      -> public/reads/*.png  (1080x1920, EEVEE)
 import bpy, math, os, random
 from mathutils import Vector
 

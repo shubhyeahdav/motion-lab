@@ -1,4 +1,4 @@
-// Launch film: "Introducing Addy" for addeity.com (deployed; screens captured from the live site on 2 Dec 2026 with
+// Launch film: "Introducing Addy" for the company site (deployed; screens captured from the live site on 2 Dec 2026 with
 // tools/capture_site.mjs). Two continuous camera worlds around a 3D phone that shows the real site, a spotlight
 // reveal for Addy between them, and the site's own line on the end card. Timing from launch.timeline.json.
 import React from 'react';
@@ -100,7 +100,7 @@ const Reveal = ({ t }) => {
         <Img src={img('addy_proud')} style={{ position: 'absolute', left: 300, top: 760 + (1 - rise) * 420, width: 480, filter: `brightness(1.02) drop-shadow(-4px -3px 0 #fff2d6cc) drop-shadow(0 30px 40px #000b)`, opacity: Math.min(1, rise * 1.5) }} />
       </AbsoluteFill>
       <Head t={t} from={REVEAL + 0.05} to={WORLD_B} lines={['INTRODUCING', <span style={{ color: SIGL }}>ADDY.</span>]} size={170} />
-      <div style={{ position: 'absolute', left: 0, right: 0, top: 1250, textAlign: 'center', fontFamily: F.lux, fontStyle: 'italic', fontSize: 58, color: '#ffffffd0', opacity: ip(lt, [0.8, 1.3], [0, 1]) }}>the web auditor from Addeity</div>
+      <div style={{ position: 'absolute', left: 0, right: 0, top: 1250, textAlign: 'center', fontFamily: F.lux, fontStyle: 'italic', fontSize: 58, color: '#ffffffd0', opacity: ip(lt, [0.8, 1.3], [0, 1]) }}>the free website check</div>
     </AbsoluteFill>
   );
 };
@@ -157,7 +157,7 @@ const End = ({ t }) => {
       <div style={{ position: 'absolute', left: 340, top: 250, width: 400, padding: '16px 0', borderRadius: 24, background: PAPER, display: 'flex', justifyContent: 'center' }}><Img src={staticFile('logo.png')} style={{ width: 340 }} /></div>
       <div style={{ position: 'absolute', left: 30, right: 30, top: 430, textAlign: 'center', fontFamily: F.cond, fontSize: 132, lineHeight: 1.02, color: '#fff' }}>SEE YOUR SITE<br />THE WAY<br /><span style={{ color: SIGL }}>AI READS IT.</span></div>
       <div style={{ position: 'absolute', left: 170, top: 900, width: 740, padding: '30px 0', borderRadius: 26, background: `linear-gradient(90deg, ${BLUE}, #4f86ff)`, color: '#fff', textAlign: 'center', fontFamily: F.tech, fontWeight: 700, fontSize: 56, boxShadow: `0 30px 60px ${BLUE}55`, transform: `scale(${0.85 + 0.15 * p})` }}>Scan my site free  →</div>
-      <div style={{ position: 'absolute', left: 0, right: 0, top: 1080, textAlign: 'center', fontFamily: F.mono, fontSize: 48, color: '#fff' }}>addeity.com/audit</div>
+      <div style={{ position: 'absolute', left: 0, right: 0, top: 1080, textAlign: 'center', fontFamily: F.mono, fontSize: 48, color: '#fff' }}>Comment SCAN</div>
       <div style={{ position: 'absolute', left: 0, right: 0, top: 1160, textAlign: 'center', fontFamily: F.lux, fontStyle: 'italic', fontSize: 42, lineHeight: 1.3, color: '#ffffffaa' }}>About a minute.<br />Nothing on your site changes.</div>
     </AbsoluteFill>
   );

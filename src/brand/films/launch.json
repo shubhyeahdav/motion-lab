@@ -1,5 +1,5 @@
 {
- "_about": "Launch film for Addy on addeity.com (deployed; captured 2 Dec 2026). Wording from the live site and the fact register: the core claim in plain words; no product names, no counts, no prices, no 'retest'. audio/mix_launch.py voices these back to back.",
+ "_about": "Launch film for Addy on the company site (deployed; captured 2 Dec 2026). Wording from the live site and the fact register: the core claim in plain words; no product names, no counts, no prices, no 'retest'. audio/mix_launch.py voices these back to back.",
  "voices": { "N": ["af_heart", 0.98] },
  "start": 0.15,
  "endCard": 4.2,
@@ -8,11 +8,11 @@
   { "who": "N", "text": "People see the design.", "gap": 0.4 },
   { "who": "N", "text": "Many AI tools read only the words your site sends first.", "gap": 0.35 },
   { "who": "N", "text": "So what do they find on yours?", "gap": 0.5 },
-  { "who": "N", "text": "Introducing Addy, the web auditor from Addeity.", "gap": 1.1 },
+  { "who": "N", "text": "Introducing Addy, the free website check.", "gap": 1.1 },
   { "who": "N", "text": "Type your website address.", "gap": 0.5 },
   { "who": "N", "text": "In about a minute, see your site the way AI reads it.", "gap": 1.0 },
   { "who": "N", "text": "Then see what to fix first, in plain words.", "gap": 0.5 },
   { "who": "N", "text": "Nothing on your site changes.", "gap": 0.7 },
-  { "who": "N", "text": "Scan your site free, at addeity dot com.", "gap": 0.6 }
+  { "who": "N", "text": "Scan your site free. Comment SCAN.", "gap": 0.6 }
  ]
 }

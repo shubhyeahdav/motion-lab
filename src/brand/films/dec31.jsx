@@ -205,7 +205,7 @@ const EndCard = ({ lt }) => {
   return (
     <AbsoluteFill style={{ background: `radial-gradient(900px 900px at 50% 40%, #f4f1ea, #d9d4c8 80%)`, opacity: p }}>
       <Headline lt={lt} lines={['SEE IF YOUR', 'WEBSITE IS UP', 'TO STANDARD.']} size={128} top={300} />
-      <div style={{ position: 'absolute', left: 190, top: 820, width: 700, padding: '34px 0', borderRadius: 30, background: GREEN, color: '#fff', textAlign: 'center', fontFamily: F.cond, fontSize: 110, boxShadow: '0 30px 40px #0004', transform: `scale(${0.96 + 0.04 * Math.sin(lt * 3)})` }}>ADDEITY.COM</div>
+      <div style={{ position: 'absolute', left: 190, top: 820, width: 700, padding: '34px 0', borderRadius: 30, background: GREEN, color: '#fff', textAlign: 'center', fontFamily: F.cond, fontSize: 110, boxShadow: '0 30px 40px #0004', transform: `scale(${0.96 + 0.04 * Math.sin(lt * 3)})` }}>the company site</div>
       <div style={{ position: 'absolute', left: 0, right: 0, top: 1100, textAlign: 'center', fontFamily: F.lux, fontStyle: 'italic', fontSize: 64, color: '#55565c' }}>The free website check</div>
       <div style={{ position: 'absolute', left: 390, top: 1230, width: 300, padding: '14px 0', borderRadius: 18, background: '#fff', display: 'flex', justifyContent: 'center', boxShadow: '0 14px 24px #0002' }}><Img src={staticFile('logo.png')} style={{ width: 260 }} /></div>
     </AbsoluteFill>

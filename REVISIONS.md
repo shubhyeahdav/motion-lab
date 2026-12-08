@@ -1,9 +1,9 @@
 # Revisions
 
-## Addeity films, ported (8 Dec 2026)
-- Five films from Addeity's editing kit: Website court ep 1 (25 s), 31 December (24 s), SaaS introduction (25 s),
+## Company films, ported (8 Dec 2026)
+- Five films from the company's editing kit: Website court ep 1 (25 s), 31 December (24 s), SaaS introduction (25 s),
   Addy reads your website (22 s), Addy launch film (32 s). Each was made voice first, checked in rounds of stills
-  plus `tools/addeity/qa.mjs`, then rendered once; all measured at −14.1 to −14.4 LUFS.
+  plus `tools/brand/qa.mjs`, then rendered once; all measured at −14.1 to −14.4 LUFS.
 - In this repo: library sounds replaced by the synthesised set (their licences forbid sharing the files); textures
   replaced by ones generated with FFmpeg; private notes removed from comments.
 - Checked here: all five bundle and render with this repo's Remotion 4.0.546.

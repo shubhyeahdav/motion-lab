@@ -151,7 +151,7 @@ const End = ({ t }) => {
     <AbsoluteFill style={{ background: `radial-gradient(900px 900px at 50% 45%, #1a1d24, #050506 80%)`, opacity: Math.min(1, p * 1.4), transform: `scale(${1.04 - 0.04 * Math.min(1, (t - at(8)) / 5)})` }}>
       <div style={{ position: 'absolute', left: 30, right: 30, top: 300, textAlign: 'center', fontFamily: F.cond, fontSize: 128, lineHeight: 1.02, color: '#fff' }}>SEE IF YOUR<br />WEBSITE IS UP<br /><span style={{ color: SIGL }}>TO STANDARD.</span></div>
       <div style={{ position: 'absolute', left: 0, right: 0, top: 820, textAlign: 'center', fontFamily: F.lux, fontStyle: 'italic', fontSize: 64, color: '#ffffffcc' }}>The free website check,</div>
-      <div style={{ position: 'absolute', left: 190, top: 930, width: 700, padding: '30px 0', borderRadius: 30, background: SIG, color: '#fff', textAlign: 'center', fontFamily: F.cond, fontSize: 104, transform: `scale(${0.8 + 0.2 * p})`, boxShadow: `0 30px 60px ${SIG}55` }}>ADDEITY.COM</div>
+      <div style={{ position: 'absolute', left: 190, top: 930, width: 700, padding: '30px 0', borderRadius: 30, background: SIG, color: '#fff', textAlign: 'center', fontFamily: F.cond, fontSize: 104, transform: `scale(${0.8 + 0.2 * p})`, boxShadow: `0 30px 60px ${SIG}55` }}>the company site</div>
       <div style={{ position: 'absolute', left: 390, top: 1160, width: 300, padding: '14px 0', borderRadius: 18, background: PAPER, display: 'flex', justifyContent: 'center' }}><Img src={staticFile('logo.png')} style={{ width: 260 }} /></div>
     </AbsoluteFill>
   );

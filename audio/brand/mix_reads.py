@@ -1,6 +1,6 @@
-"""Voice, sound and timeline for the Addy launch film. Lines are voiced back to back (each after its gap), so the
-picture reads its timing from launch.timeline.json instead of guessed seconds.
-Run: python audio/addeity/mix_launch.py
+"""Voice, sound and timeline for Addy reads your website. Lines are voiced back to back (each after its gap), so the
+picture reads its timing from reads.timeline.json instead of guessed seconds.
+Run: python audio/brand/mix_reads.py
 Library sounds come from public/sfx-lib (not in this repo; the synthesised set stands in); "kit" sounds from audio/sfx.py."""
 import json, os, sys
 import numpy as np
@@ -15,7 +15,7 @@ import sfx
 from kokoro_voice import voice_line, master
 
 SR = 48000
-data = json.load(open(os.path.join(KIT, 'src', 'addeity', 'films', 'launch.json'), encoding='utf-8'))
+data = json.load(open(os.path.join(KIT, 'src', 'brand', 'films', 'reads.json'), encoding='utf-8'))
 
 # 1. voice every line, back to back
 t = data['start']
@@ -73,45 +73,16 @@ def place(name, at, gain=1.0, length=None):
 
 
 L = timeline
-place('kit:braam', 0.04, 0.3)
-place('kit:whoosh_long', 0.1, 0.3)
-place('kit:marker', L[1]['at'] + 0.1, 0.3)
-place('kit:reverse_swell', L[2]['at'] - 0.6, 0.3)
-place('kit:whoosh_rl', L[2]['at'] - 0.1, 0.35)                  # the phone turns to show what AI reads
-place('znak-crt-16.wav', L[2]['at'] + 0.35, 0.3)
-place('kit:pop', L[3]['to'] - 0.2, 0.25)
-place('mixkit-trailer-riser-790.wav', L[4]['at'] - 1.4, 0.4)    # into the reveal
-place('kit:impact_heavy', L[4]['at'] - 0.05, 0.5)               # the spotlight lands on Addy
-place('kit:shimmer', L[4]['at'], 0.35)
-place('kit:whoosh_lr', L[5]['at'] - 0.3, 0.35)
-text = 'yourbusiness.com'
-for k in range(len(text)):
-    place('kit:key', L[5]['to'] + 0.05 + k * 0.05, 0.2)
-place('kit:click', L[5]['to'] + 0.05 + len(text) * 0.05 + 0.15, 0.5)
-place('kit:riser_long', L[6]['at'] - 0.2, 0.25)
-for k in range(5):
-    place('kit:pop', L[6]['at'] + 0.6 + k * 0.6, 0.16)
-place('kit:whoosh_long', L[7]['at'] - 0.4, 0.3)
-place('kit:marker', L[7]['at'] + 0.9, 0.35)
-place('kit:sub_drop', L[8]['at'] + 0.05, 0.18)                  # quiet for the honest line
-place('kit:whoosh_lr', L[9]['at'] - 0.3, 0.3)
-place('kit:impact', L[9]['at'] + 0.02, 0.4)
-place('kit:shimmer', L[9]['to'] + 0.1, 0.45)
-
-bpm = 104
-pulse = np.zeros(n)
-kick = sfx.norm(sfx.LIBRARY['sub_drop']()[:int(0.25 * SR)], 0.7)
-kick = kick if kick.ndim == 1 else kick.mean(1)
-for b in np.arange(0, total - 2.5, 60 / bpm):
-    if L[4]['at'] - 1.4 < b < L[4]['at'] or L[8]['at'] - 0.4 < b < L[9]['at']:
-        continue
-    i = int(b * SR); k = min(len(kick), n - i)
-    pulse[i:i + k] += kick[:k] * (0.55 if int(round(b / (60 / bpm))) % 2 else 0.85)
-x = np.arange(n) / SR
-pad = sum(np.sin(2 * np.pi * f * x + p) for f, p in ((98, 0), (146.8, 1), (196, 2), (246.9, 0.5))) / 4
-pad *= np.minimum(1, x / 2) * np.minimum(1, (total - x) / 2.5)
-fx[:, 0] += pulse * 0.13 + pad * 0.05
-fx[:, 1] += np.roll(pulse, int(0.01 * SR)) * 0.13 + np.roll(pad, int(0.012 * SR)) * 0.05
+place('kit:impact', 0.03, 0.4)                                  # the spotlight clunks on
+place('kit:reverse_swell', L[1]['at'] - 0.7, 0.25)
+for i in (1, 2, 4, 5):                                          # each card drops into the light
+    place('znak-texture-09.wav', L[i]['at'] - 0.05, 0.4, 1.2)
+place('kit:whoosh_rl', L[3]['at'] - 0.25, 0.3)
+place('kit:whoosh_lr', L[6]['at'] - 0.25, 0.3)
+# one beat of silence, then the line, then a low pulse under the button
+place('mixkit-bass-pulse-2298.wav', L[7]['to'] + 0.05, 0.25, 2.0)
+place('kit:pop', L[8]['at'], 0.25)
+place('kit:shimmer', L[8]['to'] + 0.6, 0.45)
 
 # 3. a quiet room bed under everything, ducked under the voice
 BED = os.path.join(KIT, 'public', 'sfx-lib', 'znak-vinyl-noise.wav')
@@ -129,9 +100,9 @@ fx += bed / max(1e-9, np.max(np.abs(bed))) * 0.05 * duck[:, None]
 fx *= 0.5 / max(1e-9, np.max(np.abs(fx)))
 mix = fx * (0.55 + 0.45 * duck[:, None]) + voice[:, None] * (0.8 / np.max(np.abs(voice)))
 os.makedirs(os.path.join(KIT, 'public', 'audio'), exist_ok=True)
-sf.write(os.path.join(KIT, 'public', 'audio', 'launch.wav'), master(mix.T).T, SR)
+sf.write(os.path.join(KIT, 'public', 'audio', 'reads.wav'), master(mix.T).T, SR)
 json.dump({'lines': timeline, 'speechEnd': round(speech_end, 3), 'total': round(total, 3)},
-          open(os.path.join(KIT, 'src', 'addeity', 'films', 'launch.timeline.json'), 'w', encoding='utf-8'), indent=1)
+          open(os.path.join(KIT, 'src', 'brand', 'films', 'reads.timeline.json'), 'w', encoding='utf-8'), indent=1)
 for l in timeline:
     print(f"{l['at']:6.2f}-{l['to']:6.2f} {l['who']} {l['text']}")
 print('total', round(total, 2))
