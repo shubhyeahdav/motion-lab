@@ -1,0 +1,32 @@
+{
+ "xray": 40,
+ "sees": 71,
+ "paste": 97,
+ "url": {
+  "text": "kora-homes.example",
+  "from": 99,
+  "to": 119
+ },
+ "enter": 123,
+ "n145": 137,
+ "minute": 181,
+ "fan": 215,
+ "plain": 264,
+ "one": 317,
+ "fixfirst": 334,
+ "tag": 397,
+ "agreed": 417,
+ "again": 461,
+ "n25": 490,
+ "n13": 538,
+ "scan_from": 606,
+ "scan_letters": [
+  606,
+  610,
+  614,
+  618
+ ],
+ "reply": 628,
+ "free": 618,
+ "loop_from": 709
+}

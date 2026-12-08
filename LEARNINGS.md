@@ -53,3 +53,8 @@ Rules this repo works to. Each one names where it came from. New rules are added
     fly straight into their columns; a transition there would break the one idea.
 17. **Storyboards are rendered from the build,** six stills on one sheet with words, staging, camera, sound and the
     dopamine-ladder tag, so the approval sheet and the film cannot disagree.
+18. **A SaaS promo is a product reveal set to a beat.** Lock the voice, then lay a grid (120 bpm = 15 frames a beat)
+    and land the biggest number on the drop; leave a bar of silence before the one answer.
+19. **Show the product's point of view.** One page seen twice, as customers see it and as the check sees it, says
+    more than a list of features.
+20. **Captions over a busy page need a scrim** only while the camera is pushed in; fade it with the move.

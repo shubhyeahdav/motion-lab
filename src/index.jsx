@@ -6,6 +6,8 @@ import { D3 } from './films/D3.jsx';
 import D3TL from './films/d3.timeline.json';
 import { E1 } from './films/E1.jsx';
 import E1TL from './films/e1.timeline.json';
+import { XRay } from './films/XRay.jsx';
+import XTL from './films/xray.timeline.json';
 import { COURT_DURATION, Court } from './brand/films/court.jsx';
 import { DEC31_DURATION, Dec31 } from './brand/films/dec31.jsx';
 import { SAAS_DURATION, SaasIntro } from './brand/films/saas.jsx';
@@ -16,6 +18,7 @@ const Root = () => (
   <>
     <Composition id="A2" component={A2} durationInFrames={TL.frames} fps={TL.fps} width={1080} height={1920} />
     <Composition id="D3" component={D3} durationInFrames={D3TL.frames} fps={30} width={1080} height={1920} />
+    <Composition id="XRay" component={XRay} durationInFrames={XTL.frames} fps={30} width={1080} height={1920} />
     <Composition id="E1" component={E1} durationInFrames={E1TL.frames} fps={30} width={1080} height={1920} />
     {/* Company films (src/brand): run their soundtrack scripts in audio/brand first */}
     <Composition id="Court" component={Court} durationInFrames={COURT_DURATION} fps={30} width={1080} height={1920} />

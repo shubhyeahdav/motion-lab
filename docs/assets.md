@@ -1,0 +1,40 @@
+# Asset catalogue
+
+Reusable pieces for any film. Every file here is original. 3D renders come from scripts in `blender/`, and
+code parts live in `src/fx/`.
+
+## 3D heroes (`public/hero/`, RGBA PNG)
+| Asset | Made by | Use |
+|---|---|---|
+| `num-*-ceramic.png`, `num-*-ink.png` (145, 14, 1, 0, 8) | `blender/heroes.py` | numbers that land on a beat |
+| `num-25plus-ceramic.png`, `num-13plus-ceramic.png` | `blender/promo_kit.py nums` | proof numbers |
+| `coin-tick.png`, `coin-cross.png`, `vs-badge.png` | `blender/heroes.py coins` | verdict badges |
+| `key-s.png`, `key-c.png`, `key-a.png`, `key-n.png` | `blender/promo_kit.py keys` | comment-keyword CTA; any letter: `keycap('X', 'key-x')` |
+| `tag-fixed.png` | `blender/promo_kit.py tag` | fixed price, agreed first |
+| `one-turn/` (48 frames) | `blender/turntables.py one` | the "1" turning into its spotlight |
+| `envelope-fly/` (36 frames, loops) | `blender/turntables.py envelope` | an enquiry in flight |
+| `loop-ring/` (40 frames, loops) | `blender/promo_kit.py loop` | run it again |
+
+Play a sequence with `<Seq name count start f loop size />` from `src/fx/ui.jsx`.
+
+## Grounds
+- `src/fx/kit.jsx`: night, paper, stage, glass, split, warm.
+- `src/fx/ui.jsx`: blueprint, slate.
+- `src/fx/promo.jsx`: studio (launch keynote), aurora (dark or light).
+
+## Parts
+- `src/fx/ui.jsx`:
+  - `CommentBox`, `Ghost` (big type behind the subject), `HairlineFrame`, `Folder`, `Env`, `At`, `look`, `Pic`.
+- `src/fx/promo.jsx`:
+  - `BrowserChrome` (glass browser with a typed address);
+  - `SitePage` (the EXAMPLE page in five layers: flat, X-rayed, or exploded);
+  - `KeyRow` (3D keys that press on frames);
+  - `swing()` (a damped pendulum).
+- `tools/storyboard.py`: six stills per film become one approval sheet (PNG and PDF).
+
+## Rules for new assets
+- Write a test frame first and look at it, then render the full set.
+- The camera stays still and the object moves.
+- Output paths are absolute.
+- No real brand, logo or person appears.
+- Example businesses are fictional and labelled EXAMPLE.

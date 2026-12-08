@@ -29,3 +29,11 @@
 - Voice and mix first (`audio/voice.py`, `audio/mixlib.py`, `audio/d3_mix.py`, `audio/e1_mix.py`): −14.0 LUFS before
   encoding; 21 and 20 timed events.
 - Storyboards: `tools/storyboard.py` renders six stills per film from the build into a PNG and PDF sheet.
+
+## X-Ray rev 1 (8 Dec 2026)
+- A SaaS launch-style promo (24 s): this is your website, then what the check sees. A scan bar X-rays the EXAMPLE
+  page, the page explodes into five layers while 145 checks light, fourteen cards fan out, one fix is stamped, a
+  3D FIXED tag swings, the loop ring spins on "run it again", 25+ and 13+ land, four 3D keys press SCAN.
+- Score at 120 bpm with a build, a drop on 145 and a break before the fix; −14.0 LUFS, −1.9 dBTP after encoding.
+- New reusable assets: keycaps, fixed tag, loop ring, 25+ and 13+ (`blender/promo_kit.py`); studio and aurora
+  grounds, glass browser, layered example page, key row (`src/fx/promo.jsx`). Catalogue: `docs/assets.md`.

@@ -1,0 +1,323 @@
+{
+ "fps": 30,
+ "frames": 719,
+ "voice": "af_heart",
+ "speed": 1.06,
+ "scenes": [
+  {
+   "key": "hook",
+   "text": "This is your website. This is what the check sees.",
+   "vo_start": 0.25,
+   "vo_len": 2.482,
+   "start": 0,
+   "end": 2.982,
+   "from": 0,
+   "dur": 89,
+   "vo_from": 8,
+   "words": [
+    {
+     "w": "This",
+     "f": 8
+    },
+    {
+     "w": "is",
+     "f": 14
+    },
+    {
+     "w": "your",
+     "f": 18
+    },
+    {
+     "w": "website.",
+     "f": 25
+    },
+    {
+     "w": "This",
+     "f": 40
+    },
+    {
+     "w": "is",
+     "f": 47
+    },
+    {
+     "w": "what",
+     "f": 51
+    },
+    {
+     "w": "the",
+     "f": 57
+    },
+    {
+     "w": "check",
+     "f": 63
+    },
+    {
+     "w": "sees.",
+     "f": 71
+    }
+   ]
+  },
+  {
+   "key": "run",
+   "text": "Paste your address. 145 checks, in about a minute.",
+   "vo_start": 3.232,
+   "vo_len": 3.435,
+   "start": 2.982,
+   "end": 6.918,
+   "from": 89,
+   "dur": 119,
+   "vo_from": 97,
+   "words": [
+    {
+     "w": "Paste",
+     "f": 97
+    },
+    {
+     "w": "your",
+     "f": 108
+    },
+    {
+     "w": "address.",
+     "f": 117
+    },
+    {
+     "w": "145",
+     "f": 137
+    },
+    {
+     "w": "checks,",
+     "f": 145
+    },
+    {
+     "w": "in",
+     "f": 160
+    },
+    {
+     "w": "about",
+     "f": 166
+    },
+    {
+     "w": "a",
+     "f": 177
+    },
+    {
+     "w": "minute.",
+     "f": 181
+    }
+   ]
+  },
+  {
+   "key": "questions",
+   "text": "Fourteen questions, answered in plain English.",
+   "vo_start": 7.168,
+   "vo_len": 2.502,
+   "start": 6.918,
+   "end": 9.92,
+   "from": 208,
+   "dur": 90,
+   "vo_from": 215,
+   "words": [
+    {
+     "w": "Fourteen",
+     "f": 215
+    },
+    {
+     "w": "questions,",
+     "f": 228
+    },
+    {
+     "w": "answered",
+     "f": 246
+    },
+    {
+     "w": "in",
+     "f": 259
+    },
+    {
+     "w": "plain",
+     "f": 264
+    },
+    {
+     "w": "English.",
+     "f": 273
+    }
+   ]
+  },
+  {
+   "key": "fix",
+   "text": "Then the one thing to fix first.",
+   "vo_start": 10.17,
+   "vo_len": 1.538,
+   "start": 9.92,
+   "end": 11.957,
+   "from": 298,
+   "dur": 61,
+   "vo_from": 305,
+   "words": [
+    {
+     "w": "Then",
+     "f": 305
+    },
+    {
+     "w": "the",
+     "f": 312
+    },
+    {
+     "w": "one",
+     "f": 317
+    },
+    {
+     "w": "thing",
+     "f": 322
+    },
+    {
+     "w": "to",
+     "f": 330
+    },
+    {
+     "w": "fix",
+     "f": 334
+    },
+    {
+     "w": "first.",
+     "f": 339
+    }
+   ]
+  },
+  {
+   "key": "price",
+   "text": "Want it fixed? A fixed price, agreed first. Then run it again.",
+   "vo_start": 12.207,
+   "vo_len": 3.634,
+   "start": 11.957,
+   "end": 16.091,
+   "from": 359,
+   "dur": 124,
+   "vo_from": 366,
+   "words": [
+    {
+     "w": "Want",
+     "f": 366
+    },
+    {
+     "w": "it",
+     "f": 374
+    },
+    {
+     "w": "fixed?",
+     "f": 379
+    },
+    {
+     "w": "A",
+     "f": 393
+    },
+    {
+     "w": "fixed",
+     "f": 397
+    },
+    {
+     "w": "price,",
+     "f": 406
+    },
+    {
+     "w": "agreed",
+     "f": 417
+    },
+    {
+     "w": "first.",
+     "f": 428
+    },
+    {
+     "w": "Then",
+     "f": 442
+    },
+    {
+     "w": "run",
+     "f": 450
+    },
+    {
+     "w": "it",
+     "f": 456
+    },
+    {
+     "w": "again.",
+     "f": 461
+    }
+   ]
+  },
+  {
+   "key": "proof",
+   "text": "Twenty-five plus companies. Thirteen plus partners.",
+   "vo_start": 16.341,
+   "vo_len": 2.978,
+   "start": 16.091,
+   "end": 19.569,
+   "from": 483,
+   "dur": 104,
+   "vo_from": 490,
+   "words": [
+    {
+     "w": "Twenty-five",
+     "f": 490
+    },
+    {
+     "w": "plus",
+     "f": 509
+    },
+    {
+     "w": "companies.",
+     "f": 517
+    },
+    {
+     "w": "Thirteen",
+     "f": 538
+    },
+    {
+     "w": "plus",
+     "f": 552
+    },
+    {
+     "w": "partners.",
+     "f": 560
+    }
+   ]
+  },
+  {
+   "key": "cta",
+   "text": "Comment SCAN. Free. About a minute.",
+   "vo_start": 19.819,
+   "vo_len": 2.081,
+   "start": 19.569,
+   "end": 23.972,
+   "from": 587,
+   "dur": 132,
+   "vo_from": 595,
+   "words": [
+    {
+     "w": "Comment",
+     "f": 595
+    },
+    {
+     "w": "SCAN.",
+     "f": 606
+    },
+    {
+     "w": "Free.",
+     "f": 618
+    },
+    {
+     "w": "About",
+     "f": 630
+    },
+    {
+     "w": "a",
+     "f": 639
+    },
+    {
+     "w": "minute.",
+     "f": 642
+    }
+   ]
+  }
+ ]
+}

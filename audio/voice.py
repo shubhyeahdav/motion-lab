@@ -27,6 +27,16 @@ FILMS = {
         ('split', "Your site might be working. Your enquiries might not be arriving."),
         ('cta', "Comment SCAN. Free, about a minute. Did yours arrive?"),
     ]),
+    # X-Ray: a SaaS launch-style promo. Approved claims only.
+    'xray': ('af_heart', 1.06, [
+        ('hook', "This is your website. This is what the check sees."),
+        ('run', "Paste your address. 145 checks, in about a minute."),
+        ('questions', "Fourteen questions, answered in plain English."),
+        ('fix', "Then the one thing to fix first."),
+        ('price', "Want it fixed? A fixed price, agreed first. Then run it again."),
+        ('proof', "Twenty-five plus companies. Thirteen plus partners."),
+        ('cta', "Comment SCAN. Free. About a minute."),
+    ]),
 }
 LEAD, AIR = 0.25, 0.5
 
