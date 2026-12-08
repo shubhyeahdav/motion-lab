@@ -33,15 +33,15 @@ BOARDS = {
    (800, '0:24-0:30', 'Comment SCAN. Free, about a minute. Did yours arrive?', 'Whip up to warm cream. SCAN typed and answered; fades back to paper for the loop.', 'Slow ease from 1.4x to 1.16x.', 'Key per letter, soft chime on the reply.', 'CTA: comment keyword'),
   ]},
  'xray': {
-  'title': 'X-Ray  SaaS launch promo',
+  'title': 'X-Ray  SaaS launch promo  rev 2',
   'line': 'Hook: "This is your website. This is what the check sees."  24 s, 120 bpm score with a drop on 145, loops to frame 1.',
   'shots': [
    (22, '0:00-0:01', 'This is your website.', 'Studio ground. The EXAMPLE page rises in a glass browser, tilted toward camera.', 'Settles from 1.08x to 1.0.', 'Low air, nothing else: room for the voice.', 'STOP: your own site, key visual first'),
    (62, '0:01-0:03', 'This is what the check sees.', 'A scan bar sweeps down; above it the page turns to structure: readable text boxed, the picture crossed out, check points lit.', 'Small push as the bar lands on "sees".', 'Riser under the bar, hiss of the scan, thud on "sees".', 'STUN: the X-ray reveal'),
-   (178, '0:03-0:07', 'Paste your address. 145 checks, in about a minute.', 'Address typed; the page leaves the browser and explodes into five layers; a counter runs to 145, then the ceramic 145 lands.', 'Push to the address bar, pull back for the stack.', 'Keys, enter click, kick and hats build, drop on 145.', 'STUN: the number on the drop'),
+   (178, '0:03-0:07', 'Paste your address. 145 checks, in about a minute.', 'Address typed; the page leaves the browser and opens into five layers; one large typeset 145 counts up and settles on the drop.', 'Push to the address bar, pull back for the stack.', 'Keys, enter click, kick and hats build, drop on 145.', 'STUN: the number on the drop'),
    (345, '0:07-0:12', 'Fourteen questions, in plain English. Then the one thing to fix first.', 'Fourteen cards fan out; one flips to a plain-English answer; the rest fall away and the EXAMPLE fix card is stamped FIX FIRST.', 'Rises with the flip, settles on the stamp.', 'Pluck run across the fan, break before the stamp.', 'LEAN then STUN: one answer'),
-   (440, '0:12-0:16', 'A fixed price, agreed first. Then run it again.', 'On paper, the 3D FIXED tag drops on a string and swings; "agreed first" writes in; the loop ring spins on "again".', 'Slow drift down with the tag.', 'Clank on the tag, tick on "agreed", groove back in.', 'SNAPBACK: no surprise cost'),
-   (630, '0:20-0:24', 'Comment SCAN. Free. About a minute.', 'Four 3D keycaps press S, C, A, N on the beat; the comment is answered. Fades to the studio so the loop is seamless.', 'Eases from 1.25x to 1.0.', 'Key clicks with a soft kick, chime on the reply.', 'CTA: comment keyword'),
+   (440, '0:12-0:16', 'A fixed price, agreed first. Then run it again.', 'On paper, a keyframed Blender paper tag (studio HDRI) drops, bounces once and settles; "agreed first" writes in; a matte loop ring turns once on "again" and holds.', 'Locked, slow drift.', 'Clank on the tag, tick on "agreed", groove back in.', 'SNAPBACK: no surprise cost'),
+   (630, '0:20-0:24', 'Comment SCAN. Free. About a minute.', 'A graphite key row lit by the studio HDRI presses S, C, A, N on the beat; the comment is answered. Fades to the studio so the loop is seamless.', 'Fades in, eases from 0.96x to 1.0.', 'Key clicks with a soft kick, chime on the reply.', 'CTA: comment keyword'),
   ]},
 }
 

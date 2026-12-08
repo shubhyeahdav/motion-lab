@@ -58,3 +58,7 @@ Rules this repo works to. Each one names where it came from. New rules are added
 19. **Show the product's point of view.** One page seen twice, as customers see it and as the check sees it, says
     more than a list of features.
 20. **Captions over a busy page need a scrim** only while the camera is pushed in; fade it with the move.
+21. **Calm 3D beats glossy 3D.** A real studio HDRI, matte materials and one soft light read as a product; glossy
+    toys spinning on loops read as decoration. Play once, settle, hold.
+22. **Numbers are type, not objects.** A large typeset count is cleaner than a 3D numeral and never fights the caption.
+23. **Shadow-catcher planes have edges.** Fade the PNG's edges in CSS or the plane shows as a grey box.

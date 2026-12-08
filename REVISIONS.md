@@ -37,3 +37,12 @@
 - Score at 120 bpm with a build, a drop on 145 and a break before the fix; −14.0 LUFS, −1.9 dBTP after encoding.
 - New reusable assets: keycaps, fixed tag, loop ring, 25+ and 13+ (`blender/promo_kit.py`); studio and aurora
   grounds, glass browser, layered example page, key row (`src/fx/promo.jsx`). Catalogue: `docs/assets.md`.
+
+## X-Ray rev 2 (8 Dec 2026)
+- Owner note: the 3D was distracting. Glossy toys replaced with a calm set lit by a CC0 studio HDRI, matte
+  materials and real Blender keyframes that play once and hold (`blender/promo_kit_v2.py`).
+- Numbers are type now: one typeset 145 on the drop; 25+ and 13+ count up in a masked rise.
+- Paper tag drops and settles; loop ring turns once; graphite key row presses SCAN. Camera drift lowered to 0.3–0.4,
+  FIX FIRST stamp lands from 1.25x.
+- Pacing checked against the 8 Dec direction pack: beats 61–132 frames, CTA longest, no three equal beats.
+- ArtCraft was not used: Windows Application Control blocks it.

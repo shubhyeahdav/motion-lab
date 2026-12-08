@@ -33,7 +33,7 @@ const Page = () => {
   return (
     <AbsoluteFill>
       <StudioGround />
-      <Cam keys={keys} at={F} seed="page">
+      <Cam keys={keys} at={F} drift={0.4} seed="page">
         <At x={540} y={790 + (1 - rise) * 700} ry={-10 * flat} rx={6 * flat} o={Math.min(1, rise * 1.4)}>
           <div style={{ position: 'relative' }}>
             <Example />
@@ -53,11 +53,10 @@ const Page = () => {
             </div>
           </div>
         </At>
-        {/* counter, then the ceramic 145 */}
-        <At x={540} y={260} o={ramp(F, EV.enter + 8, EV.enter + 14) * (1 - ramp(F, EV.n145 - 2, EV.n145 + 2))}>
-          <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 96, color: '#CFE0FF', letterSpacing: '0.04em' }}>{String(lit).padStart(3, '0')}</div>
+        {/* the count is the hero: type, not a 3D toy. It runs with the checks and settles on 145 with the drop */}
+        <At x={540} y={250} s={1 + 0.05 * (1 - ramp(F, EV.n145, EV.n145 + 12, 0, 1, EOUT)) * (F >= EV.n145 ? 1 : 0)} o={ramp(F, EV.enter + 8, EV.enter + 16)}>
+          <div style={{ fontFamily: INTER, fontWeight: 900, fontSize: 210, lineHeight: 1, letterSpacing: '-0.05em', fontVariantNumeric: 'tabular-nums', backgroundImage: F >= EV.n145 ? 'linear-gradient(180deg,#FFFFFF 30%,#BFD3FF)' : 'linear-gradient(180deg,rgba(255,255,255,.55),rgba(191,211,255,.35))', WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent' }}>{lit}</div>
         </At>
-        {F >= EV.n145 - 2 && <At x={540} y={270 - (1 - n145) * 120} s={0.5 + 0.5 * n145} o={Math.min(1, n145 * 1.5)}><Pic src="num-145-ceramic" h={230} /></At>}
         <At x={540} y={410} o={ramp(F, EV.n145 + 6, EV.n145 + 14)}><div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 28, letterSpacing: '0.22em', color: 'rgba(207,224,255,.8)' }}>CHECKS</div></At>
         {F >= EV.minute - 2 && <At x={540} y={1200 - (1 - pill) * 60} s={0.7 + 0.3 * pill} o={Math.min(1, pill * 1.5)}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 16, padding: '14px 30px 14px 18px', borderRadius: 99, background: 'rgba(255,255,255,.1)', border: '1.5px solid rgba(255,255,255,.3)', backdropFilter: 'blur(10px)' }}>
@@ -96,7 +95,7 @@ const Questions = () => {
   return (
     <AbsoluteFill>
       <AuroraGround />
-      <Cam keys={keys} at={F} seed="q">
+      <Cam keys={keys} at={F} drift={0.4} seed="q">
         {[...Array.from({ length: 14 }).keys()].filter((i) => i !== PICK).concat([PICK]).map((i) => {
           const a = -42 + i * (84 / 13), p = ramp(F, EV.fan - 4 + i * 1.4, EV.fan + 14 + i * 1.4, 0, 1, EOUT);
           const ang = a * p, rad = (ang * Math.PI) / 180;
@@ -125,7 +124,7 @@ const Questions = () => {
               <div style={{ fontWeight: 800, fontSize: 26, lineHeight: 1.15, margin: '18px 0 14px' }}>{QS[1]}</div>
               <div style={{ fontWeight: 600, fontSize: 21, lineHeight: 1.3, color: '#334' }}>Not yet. The prices are inside a picture, so AI and search can't read them.</div>
             </Card>
-            {F >= EV.fixfirst - 1 && <div style={{ position: 'absolute', right: -40, top: -36, transform: `rotate(8deg) scale(${2 - stamp})`, opacity: Math.min(1, stamp * 2), padding: '8px 18px', borderRadius: 12, background: C.amber, color: C.ink, fontFamily: MONO, fontWeight: 700, fontSize: 24, letterSpacing: '0.14em', boxShadow: '0 12px 30px rgba(255,194,75,.5)' }}>FIX FIRST</div>}
+            {F >= EV.fixfirst - 1 && <div style={{ position: 'absolute', right: -40, top: -36, transform: `rotate(6deg) scale(${1.25 - 0.25 * stamp})`, opacity: Math.min(1, stamp * 2), padding: '8px 18px', borderRadius: 12, background: C.amber, color: C.ink, fontFamily: MONO, fontWeight: 700, fontSize: 24, letterSpacing: '0.14em', boxShadow: '0 12px 30px rgba(255,194,75,.5)' }}>FIX FIRST</div>}
           </div>
         </At>}
       </Cam>
@@ -136,25 +135,20 @@ const Questions = () => {
 // ── 5 PRICE: on paper, a swing tag drops in on its string; "agreed first" is written under it; the loop spins ──
 const Price = () => {
   const sc = S.price, F = useAbs(sc.from - 10), E = end('price');
-  const drop = ramp(F, EV.tag - 8, EV.tag, 0, 1, EOUT);
-  const ang = swing(F, EV.tag, 22, 16, 5.5);
   const ag = ramp(F, EV.agreed - 2, EV.agreed + 14, 0, 1, EOUT);
-  const lp = pop(F, EV.again - 2, 30, { damping: 12, stiffness: 150 });
+  const lp = ramp(F, EV.again - 8, EV.again, 0, 1, EOUT);
   const keys = [[sc.from - 10, look(540, 760, 1.1)], [EV.tag + 10, look(540, 760, 1.0)], [EV.agreed + 10, look(540, 820, 1.0)], [EV.again + 4, look(540, 900, 1.02)], [E + 10, look(540, 900, 1.04)]];
   return (
     <AbsoluteFill>
       <PaperGround />
-      <Cam keys={keys} at={F} seed="price">
-        <div style={{ position: 'absolute', left: 540, top: -600 + drop * 600, width: 0, height: 0, transform: `rotate(${ang}deg)`, transformOrigin: '0 0' }}>
-          <div style={{ position: 'absolute', left: -1, top: 0, width: 3, height: 562, background: 'linear-gradient(#8A7F70,#5C5348)' }} />
-          <div style={{ position: 'absolute', left: -80, top: 560 - 254, transform: `rotate(${-ang * 0.6}deg)`, transformOrigin: '80px 254px' }}><Pic src="tag-fixed" h={520} /></div>
-        </div>
+      <Cam keys={keys} at={F} drift={0.4} seed="price">
+        {F >= EV.tag - 10 && <At x={540} y={560}><Seq name="tag-drop" count={24} start={EV.tag - 9} f={F} size={780} style={{ filter: 'brightness(1.1) sepia(.12)' }} /></At>}
         <At x={540} y={1060} o={ag}>
           <div style={{ textAlign: 'center', fontFamily: SERIF, fontStyle: 'italic', fontWeight: 500, fontSize: 64, color: C.ink, clipPath: `inset(0 ${100 - ag * 100}% 0 0)` }}>a fixed price, <span style={{ fontWeight: 700, color: C.blue }}>agreed first</span></div>
         </At>
-        {F >= EV.again - 4 && <At x={540} y={1250} s={0.5 + 0.5 * lp} o={Math.min(1, lp * 1.5)}>
+        {F >= EV.again - 4 && <At x={540} y={1250} s={0.9 + 0.1 * lp} o={lp}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-            <Seq name="loop-ring" count={40} start={EV.again - 4} f={F} loop size={190} />
+            <Seq name="loop-once" count={28} start={EV.again - 6} f={F} size={200} />
             <div style={{ fontFamily: MONO, fontWeight: 700, fontSize: 34, letterSpacing: '0.2em', color: C.ink }}>RUN IT AGAIN</div>
           </div>
         </At>}
@@ -163,7 +157,15 @@ const Price = () => {
   );
 };
 
-// ── 6 PROOF: two ceramic numbers land in the glass ──
+// ── 6 PROOF: two numbers count up and settle on the word; a mask lifts each one into place ──
+const Num = ({ f, at, n }) => {
+  const p = ramp(f, at - 12, at, 0, 1, EOUT), v = Math.round(n * ramp(f, at - 12, at, 0, 1, (t) => 1 - (1 - t) ** 3));
+  return (
+    <div style={{ overflow: 'hidden', padding: '10px 20px' }}>
+      <div style={{ transform: `translateY(${(1 - p) * 110}%)`, fontFamily: INTER, fontWeight: 900, fontSize: 280, lineHeight: 1, letterSpacing: '-0.05em', fontVariantNumeric: 'tabular-nums', backgroundImage: 'linear-gradient(180deg,#FFFFFF 35%,#BFD3FF)', WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent' }}>{v}+</div>
+    </div>
+  );
+};
 const Proof = () => {
   const sc = S.proof, F = useAbs(sc.from - 10), E = end('proof');
   const a = pop(F, EV.n25, 30, { damping: 10, stiffness: 160 }), b = pop(F, EV.n13, 30, { damping: 10, stiffness: 160 });
@@ -172,10 +174,10 @@ const Proof = () => {
   return (
     <AbsoluteFill>
       <GlassGround />
-      <Cam keys={keys} at={F} seed="proof">
-        {F >= EV.n25 - 2 && <At x={400} y={640 - (1 - a) * 160} s={0.5 + 0.5 * a} o={Math.min(1, a * 1.5)}><Pic src="num-25plus-ceramic" h={340} /></At>}
+      <Cam keys={keys} at={F} drift={0.4} seed="proof">
+        <At x={400} y={660}><Num f={F} at={EV.n25} n={25} /></At>
         <At x={400} y={850}>{lab('COMPANIES', EV.n25)}</At>
-        {F >= EV.n13 - 2 && <At x={680} y={1020 - (1 - b) * 160} s={0.5 + 0.5 * b} o={Math.min(1, b * 1.5)}><Pic src="num-13plus-ceramic" h={340} /></At>}
+        <At x={680} y={1040}><Num f={F} at={EV.n13} n={13} /></At>
         <At x={680} y={1230}>{lab('PARTNERS', EV.n13)}</At>
       </Cam>
     </AbsoluteFill>
@@ -191,8 +193,8 @@ const Cta = () => {
   return (
     <AbsoluteFill>
       <WarmGround />
-      <Cam keys={keys} at={F} drift={0.6} seed="cta">
-        <At x={540} y={640}><KeyRow f={F} at={EV.scan_letters} appear={sc.from - 4} size={236} gap={0} /></At>
+      <Cam keys={keys} at={F} drift={0.3} seed="cta">
+        <At x={540} y={650} o={ramp(F, sc.from - 2, sc.from + 10)} s={0.96 + 0.04 * ramp(F, sc.from - 2, sc.from + 14, 0, 1, EOUT)}><Seq name="key-row" count={24} start={EV.scan_letters[0] - 3} f={F} size={980} style={{ height: 466, WebkitMaskImage: 'linear-gradient(90deg, transparent 0%, #000 6%, #000 94%, transparent 100%), linear-gradient(180deg, transparent 0%, #000 16%, #000 62%, transparent 92%)', maskImage: 'linear-gradient(90deg, transparent 0%, #000 6%, #000 94%, transparent 100%), linear-gradient(180deg, transparent 0%, #000 16%, #000 62%, transparent 92%)', WebkitMaskComposite: 'source-in', maskComposite: 'intersect' }} /></At>
         {F >= EV.scan_letters[3] && <At x={540} y={1080 + (1 - box) * 160} s={0.84} o={Math.min(1, box * 1.5)}>
           <CommentBox f={F} letters={EV.scan_letters} reply={EV.reply} replyText="Sent. Free, about a minute." />
         </At>}

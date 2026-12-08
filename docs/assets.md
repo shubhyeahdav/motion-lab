@@ -15,6 +15,18 @@ code parts live in `src/fx/`.
 | `envelope-fly/` (36 frames, loops) | `blender/turntables.py envelope` | an enquiry in flight |
 | `loop-ring/` (40 frames, loops) | `blender/promo_kit.py loop` | run it again |
 
+### Calm set v2 (studio HDRI, matte, keyframed, plays once and holds)
+`blender/promo_kit_v2.py <out> keys|tag|loop [test]`. Lit by `blender/hdri/studio_small_09_1k.hdr`
+(Poly Haven, CC0, see `blender/hdri/SOURCES.txt`), look AgX Base Contrast.
+
+| Asset | Keys | Use |
+|---|---|---|
+| `key-row/` (24 frames) | graphite keys press one after another, 4 frames apart | comment-keyword CTA; mask the shadow plane's edges in CSS |
+| `tag-drop/` (24 frames) | paper tag drops, bounces once at frame 13, settles by 23 | fixed price, agreed first |
+| `loop-once/` (28 frames) | 12 degree anticipation, one turn, 6 degree settle | run it again |
+
+The v1 glossy pieces above stay for reference; prefer the calm set in launch work.
+
 Play a sequence with `<Seq name count start f loop size />` from `src/fx/ui.jsx`.
 
 ## Grounds
