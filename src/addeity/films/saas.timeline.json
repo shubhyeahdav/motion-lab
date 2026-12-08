@@ -1,0 +1,60 @@
+{
+ "lines": [
+  {
+   "who": "N",
+   "text": "Your website looks finished.",
+   "at": 0.15,
+   "to": 1.488
+  },
+  {
+   "who": "N",
+   "text": "But is it up to standard?",
+   "at": 1.838,
+   "to": 3.148
+  },
+  {
+   "who": "N",
+   "text": "From the outside, it's hard to tell.",
+   "at": 3.648,
+   "to": 5.6
+  },
+  {
+   "who": "N",
+   "text": "So we made a free check.",
+   "at": 6.05,
+   "to": 7.249
+  },
+  {
+   "who": "N",
+   "text": "Paste your address.",
+   "at": 7.649,
+   "to": 8.591
+  },
+  {
+   "who": "N",
+   "text": "In about a minute, it checks whether your website is up to standard.",
+   "at": 9.491,
+   "to": 12.851
+  },
+  {
+   "who": "N",
+   "text": "Then it shows the first thing to fix, in plain words.",
+   "at": 13.351,
+   "to": 16.208
+  },
+  {
+   "who": "N",
+   "text": "Nothing on your site changes.",
+   "at": 17.008,
+   "to": 18.625
+  },
+  {
+   "who": "N",
+   "text": "See if your website is up to standard.",
+   "at": 19.325,
+   "to": 21.285
+  }
+ ],
+ "speechEnd": 21.285,
+ "total": 25.285
+}

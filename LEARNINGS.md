@@ -18,6 +18,18 @@ Rules this repo works to. Each one names where it came from. New rules are added
 7. **Hook motion is either very calm or very busy,** never medium. Calm hooks (0.1–0.8) rely on a question or a typed
    line; busy hooks (7–37) rely on cuts. Pick one on purpose.
 
+## From the Addeity films (Nov–Dec 2026)
+13. **Measure the layout, don't eyeball it.** A probe logs every text box per frame; a check fails on text under
+    Instagram's own interface (top 220, bottom 420, the right buttons) or on text over text, shown twice in a row.
+    It caught captions and headlines our eyes had passed.
+14. **Headlines cut, they never cross-fade.** A 0.25 s fade between two headlines read as overlapping type.
+15. **Characters sit behind the set.** Redraw the desk or rail in front of a character, give it a contact shadow, tint
+    it to the room's light and add a rim from the key side; otherwise it floats.
+16. **Real screens beat mock-ups.** A launch film built from phone-size captures of the live site, with the typing
+    overlaid on the real field, reads as the product; a drawn panel reads as a promise.
+17. **Only licensed files leave the machine.** Library sounds and textures whose licences allow use only inside your
+    own project stay out of a public repo; keep stand-ins that anyone may use.
+
 ## From building A2 (rev 1)
 8. **Audio first.** Voice and sound are generated before picture; the mixer writes the frame of every event to
    `*.events.json`, and the picture reads it. Picture and sound cannot drift.

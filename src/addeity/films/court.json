@@ -1,0 +1,17 @@
+{
+ "_about": "Website court, episode 1 (campaign script 1). audio/mix_court.py voices these lines back to back and writes court.timeline.json; the picture follows that timeline. gap = silence before the line.",
+ "voices": { "B": ["af_bella", 1.0], "F": ["am_michael*0.5+am_liam*0.5", 1.02] },
+ "start": 0.15,
+ "endCard": 3.2,
+ "lines": [
+  { "who": "B", "text": "This button is on trial.", "gap": 0 },
+  { "who": "B", "text": "It says click here. Here for what?", "gap": 0.35 },
+  { "who": "F", "text": "Your honour, everyone uses it.", "gap": 0.3 },
+  { "who": "B", "text": "Exhibit B. Every link on the page, read alone.", "gap": 0.35 },
+  { "who": "B", "text": "Click here. Click here. Click here.", "gap": 0.2 },
+  { "who": "F", "text": "They're very consistent.", "gap": 0.55 },
+  { "who": "B", "text": "The visitor froze. Will I pay? Will it download?", "gap": 0.35 },
+  { "who": "F", "text": "Fine. I'll change it. Can I appeal?", "gap": 0.45 },
+  { "who": "B", "text": "Ask the jury. Guilty or not, and why?", "gap": 0.4 }
+ ]
+}

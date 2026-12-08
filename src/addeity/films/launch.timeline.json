@@ -1,0 +1,66 @@
+{
+ "lines": [
+  {
+   "who": "N",
+   "text": "Your website has two readers.",
+   "at": 0.15,
+   "to": 1.768
+  },
+  {
+   "who": "N",
+   "text": "People see the design.",
+   "at": 2.168,
+   "to": 3.433
+  },
+  {
+   "who": "N",
+   "text": "Many AI tools read only the words your site sends first.",
+   "at": 3.783,
+   "to": 7.27
+  },
+  {
+   "who": "N",
+   "text": "So what do they find on yours?",
+   "at": 7.77,
+   "to": 9.353
+  },
+  {
+   "who": "N",
+   "text": "Introducing Addy, the web auditor from Addeity.",
+   "at": 10.453,
+   "to": 13.183
+  },
+  {
+   "who": "N",
+   "text": "Type your website address.",
+   "at": 13.683,
+   "to": 15.034
+  },
+  {
+   "who": "N",
+   "text": "In about a minute, see your site the way AI reads it.",
+   "at": 16.034,
+   "to": 18.933
+  },
+  {
+   "who": "N",
+   "text": "Then see what to fix first, in plain words.",
+   "at": 19.433,
+   "to": 21.75
+  },
+  {
+   "who": "N",
+   "text": "Nothing on your site changes.",
+   "at": 22.45,
+   "to": 24.068
+  },
+  {
+   "who": "N",
+   "text": "Scan your site free, at addeity dot com.",
+   "at": 24.668,
+   "to": 27.151
+  }
+ ],
+ "speechEnd": 27.151,
+ "total": 31.951
+}

@@ -15,6 +15,14 @@ ROOT = os.path.join(os.path.dirname(__file__), '..')
 CACHE = os.path.join(ROOT, 'out', 'voice', 'cache')
 _kokoro = None
 
+def style(name):
+    """a voice name, or a mix of voices as 'am_michael*0.5+am_liam*0.5' (Kokoro voices are style vectors)"""
+    if '+' not in name and '*' not in name:
+        return name
+    parts = [p.split('*') for p in name.split('+')]
+    return sum(_kokoro.get_voice_style(v) * float(w[0] if w else 1) for v, *w in parts)
+
+
 def voice_line(text, name='am_michael', speed=1.0, trim_db=-42):
     os.makedirs(CACHE, exist_ok=True)
     key = hashlib.sha1(f'{name}|{speed}|{text}'.encode()).hexdigest()[:16]
@@ -24,7 +32,7 @@ def voice_line(text, name='am_michael', speed=1.0, trim_db=-42):
         if _kokoro is None:
             from kokoro_onnx import Kokoro
             _kokoro = Kokoro(os.path.join(ROOT, 'models', 'kokoro', 'kokoro-v1.0.onnx'), os.path.join(ROOT, 'models', 'kokoro', 'voices-v1.0.bin'))
-        audio, sr = _kokoro.create(text, voice=name, speed=speed, lang='en-us')
+        audio, sr = _kokoro.create(text, voice=style(name), speed=speed, lang='en-us')
         sf.write(path, signal.resample_poly(audio, SR, sr), SR)
     x, _ = sf.read(path)
     db = 20 * np.log10(np.abs(x) + 1e-9)

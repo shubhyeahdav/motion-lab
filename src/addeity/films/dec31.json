@@ -1,0 +1,15 @@
+{
+ "_about": "31 December (fact re-checked on php.net, 30 Nov 2026). audio/mix_dec31.py voices these back to back and writes dec31.timeline.json.",
+ "voices": { "B": ["af_bella", 1.0] },
+ "start": 0.12,
+ "endCard": 3.2,
+ "lines": [
+  { "who": "B", "text": "Your website could lose its security fixes on the thirty first of December.", "gap": 0 },
+  { "who": "B", "text": "Check one thing. Does it run PHP eight point two?", "gap": 0.35 },
+  { "who": "B", "text": "Its security fixes end that day.", "gap": 0.3 },
+  { "who": "B", "text": "Older versions have already stopped.", "gap": 0.3 },
+  { "who": "B", "text": "Send your host one line. Which PHP version am I on?", "gap": 0.35 },
+  { "who": "B", "text": "Eight point three or newer gives you more time.", "gap": 0.4 },
+  { "who": "B", "text": "Do you know yours?", "gap": 0.45 }
+ ]
+}
