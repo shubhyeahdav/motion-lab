@@ -1,0 +1,17 @@
+{
+ "_about": "SaaS introduction for the free website check. Style: 'Noise to clarity' (reference-styles #2) told as one continuous camera move; script shape: problem, product, how, reassurance, end card. Only the approved offer wording: checks whether a website is up to standard, the first thing to fix in plain words, about a minute, nothing on the site changes. The product screen is an illustration, labelled so.",
+ "voices": { "N": ["af_heart", 0.98] },
+ "start": 0.15,
+ "endCard": 3.4,
+ "lines": [
+  { "who": "N", "text": "Your website looks finished.", "gap": 0 },
+  { "who": "N", "text": "But is it up to standard?", "gap": 0.35 },
+  { "who": "N", "text": "From the outside, it's hard to tell.", "gap": 0.5 },
+  { "who": "N", "text": "So we made a free check.", "gap": 0.45 },
+  { "who": "N", "text": "Paste your address.", "gap": 0.4 },
+  { "who": "N", "text": "In about a minute, it checks whether your website is up to standard.", "gap": 0.9 },
+  { "who": "N", "text": "Then it shows the first thing to fix, in plain words.", "gap": 0.5 },
+  { "who": "N", "text": "Nothing on your site changes.", "gap": 0.8 },
+  { "who": "N", "text": "See if your website is up to standard.", "gap": 0.7 }
+ ]
+}

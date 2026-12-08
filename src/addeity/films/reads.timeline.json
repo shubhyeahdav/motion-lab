@@ -1,0 +1,60 @@
+{
+ "lines": [
+  {
+   "who": "F",
+   "text": "I let Addy read my website. Out loud.",
+   "at": 0.12,
+   "to": 2.442
+  },
+  {
+   "who": "B",
+   "text": "Tab name. Home.",
+   "at": 2.842,
+   "to": 4.13
+  },
+  {
+   "who": "B",
+   "text": "First thing on the page. We value your cookies.",
+   "at": 4.48,
+   "to": 7.019
+  },
+  {
+   "who": "F",
+   "text": "Skip that. Read the good part.",
+   "at": 7.319,
+   "to": 8.985
+  },
+  {
+   "who": "B",
+   "text": "Heading. Welcome to our website.",
+   "at": 9.335,
+   "to": 11.211
+  },
+  {
+   "who": "B",
+   "text": "Button. Submit.",
+   "at": 11.561,
+   "to": 12.618
+  },
+  {
+   "who": "F",
+   "text": "Read the good part.",
+   "at": 12.918,
+   "to": 14.185
+  },
+  {
+   "who": "B",
+   "text": "That was the good part.",
+   "at": 15.085,
+   "to": 16.126
+  },
+  {
+   "who": "B",
+   "text": "What would yours say first?",
+   "at": 16.726,
+   "to": 17.96
+  }
+ ],
+ "speechEnd": 17.96,
+ "total": 21.76
+}

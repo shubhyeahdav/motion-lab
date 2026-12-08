@@ -1,0 +1,48 @@
+{
+ "lines": [
+  {
+   "who": "B",
+   "text": "Your website could lose its security fixes on the thirty first of December.",
+   "at": 0.12,
+   "to": 4.311
+  },
+  {
+   "who": "B",
+   "text": "Check one thing. Does it run PHP eight point two?",
+   "at": 4.661,
+   "to": 7.732
+  },
+  {
+   "who": "B",
+   "text": "Its security fixes end that day.",
+   "at": 8.032,
+   "to": 9.893
+  },
+  {
+   "who": "B",
+   "text": "Older versions have already stopped.",
+   "at": 10.193,
+   "to": 12.039
+  },
+  {
+   "who": "B",
+   "text": "Send your host one line. Which PHP version am I on?",
+   "at": 12.389,
+   "to": 16.041
+  },
+  {
+   "who": "B",
+   "text": "Eight point three or newer gives you more time.",
+   "at": 16.441,
+   "to": 18.923
+  },
+  {
+   "who": "B",
+   "text": "Do you know yours?",
+   "at": 19.373,
+   "to": 20.279
+  }
+ ],
+ "speechEnd": 20.279,
+ "total": 24.079
+}

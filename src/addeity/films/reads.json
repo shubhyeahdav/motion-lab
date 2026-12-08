@@ -1,0 +1,17 @@
+{
+ "_about": "Addy reads your website (campaign script 2). Demo shop only. audio/mix_reads.py voices these back to back and writes reads.timeline.json.",
+ "voices": { "B": ["af_bella", 1.0], "F": ["am_michael*0.5+am_liam*0.5", 1.02] },
+ "start": 0.12,
+ "endCard": 3.2,
+ "lines": [
+  { "who": "F", "text": "I let Addy read my website. Out loud.", "gap": 0 },
+  { "who": "B", "text": "Tab name. Home.", "gap": 0.4 },
+  { "who": "B", "text": "First thing on the page. We value your cookies.", "gap": 0.35 },
+  { "who": "F", "text": "Skip that. Read the good part.", "gap": 0.3 },
+  { "who": "B", "text": "Heading. Welcome to our website.", "gap": 0.35 },
+  { "who": "B", "text": "Button. Submit.", "gap": 0.35 },
+  { "who": "F", "text": "Read the good part.", "gap": 0.3 },
+  { "who": "B", "text": "That was the good part.", "gap": 0.9 },
+  { "who": "B", "text": "What would yours say first?", "gap": 0.6 }
+ ]
+}

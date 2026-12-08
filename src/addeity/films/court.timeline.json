@@ -1,0 +1,60 @@
+{
+ "lines": [
+  {
+   "who": "B",
+   "text": "This button is on trial.",
+   "at": 0.15,
+   "to": 1.353
+  },
+  {
+   "who": "B",
+   "text": "It says click here. Here for what?",
+   "at": 1.703,
+   "to": 3.521
+  },
+  {
+   "who": "F",
+   "text": "Your honour, everyone uses it.",
+   "at": 3.821,
+   "to": 5.626
+  },
+  {
+   "who": "B",
+   "text": "Exhibit B. Every link on the page, read alone.",
+   "at": 5.976,
+   "to": 8.938
+  },
+  {
+   "who": "B",
+   "text": "Click here. Click here. Click here.",
+   "at": 9.138,
+   "to": 10.774
+  },
+  {
+   "who": "F",
+   "text": "They're very consistent.",
+   "at": 11.324,
+   "to": 12.762
+  },
+  {
+   "who": "B",
+   "text": "The visitor froze. Will I pay? Will it download?",
+   "at": 13.112,
+   "to": 15.803
+  },
+  {
+   "who": "F",
+   "text": "Fine. I'll change it. Can I appeal?",
+   "at": 16.253,
+   "to": 18.396
+  },
+  {
+   "who": "B",
+   "text": "Ask the jury. Guilty or not, and why?",
+   "at": 18.796,
+   "to": 21.279
+  }
+ ],
+ "speechEnd": 21.279,
+ "total": 25.079
+}
