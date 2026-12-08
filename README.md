@@ -40,3 +40,8 @@ The example businesses shown in films are fictional and labelled EXAMPLE.
 
 ## Licences
 Code: MIT. Sound effects: Kenney (CC0), see `public/sfx/LICENSES.md`. Font in `blender/fonts`: SIL OFL.
+
+## Second engines (8 Dec 2026)
+- `canvas/` – Motion Canvas 3.17 (MIT) for code-first explainers: `cd canvas && npm install && npx vite`.
+- `hyperframes` CLI (dev dependency) – HTML/GSAP to MP4 for fast caption and overlay pieces: `npx hyperframes --help`.
+- `@theatre/core` + `@theatre/studio` (studio is AGPL, dev-only) for hand-tuning camera curves; `@lottiefiles/dotlottie-web` for Lottie assets.

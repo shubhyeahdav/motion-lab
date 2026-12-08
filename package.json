@@ -7,6 +7,7 @@
     "render:a2": "remotion render src/index.jsx A2 out/a2.mp4"
   },
   "dependencies": {
+    "@lottiefiles/dotlottie-web": "^0.83.2",
     "@react-three/fiber": "9.8.2",
     "@remotion/cli": "4.0.546",
     "@remotion/google-fonts": "4.0.546",
@@ -19,10 +20,15 @@
     "@remotion/shapes": "4.0.546",
     "@remotion/three": "4.0.546",
     "@remotion/transitions": "4.0.546",
+    "@theatre/core": "^0.7.2",
     "lottie-web": "5.13.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "remotion": "4.0.546",
     "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@theatre/studio": "^0.7.2",
+    "hyperframes": "^0.10.23"
   }
 }

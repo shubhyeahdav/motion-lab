@@ -5,3 +5,4 @@ out
 !public/sfx/**/*.wav
 refs
 __pycache__
+dist
