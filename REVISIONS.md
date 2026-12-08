@@ -19,3 +19,13 @@
 - Fixed after the first frame check: card overlapping the caption (camera framed lower), winner cropped on the
   verdict (camera moves less), empty top half on the call to action (SCAN in big type behind the box).
 - Frames: `docs/a2-rev1-frames.jpg`.
+
+## D3 and E1 rev 1 (8 Dec 2026)
+- D3 "The sorting room" (25.5 s): blueprint table, 145 tiles sort into 14 columns, a hundred-line list folds into
+  one tile that turns into the Blender 1, a timer ring, kept and lost piles, comment box. Loops to the blueprint.
+- E1 "The envelope's journey" (30.3 s): Send pressed on frame 6, the form folds into a Blender envelope that flies
+  over the inbox into spam, eight months stack up, the check reads the page, two paths, comment box. Loops to paper.
+- New grounds: blueprint and slate; hairline frame for the editorial scenes (`src/fx/ui.jsx`).
+- Voice and mix first (`audio/voice.py`, `audio/mixlib.py`, `audio/d3_mix.py`, `audio/e1_mix.py`): −14.0 LUFS before
+  encoding; 21 and 20 timed events.
+- Storyboards: `tools/storyboard.py` renders six stills per film from the build into a PNG and PDF sheet.

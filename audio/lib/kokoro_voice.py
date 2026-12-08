@@ -14,6 +14,8 @@ SR = 48000
 ROOT = os.path.join(os.path.dirname(__file__), '..')
 CACHE = os.path.join(ROOT, 'out', 'voice', 'cache')
 _kokoro = None
+# model files are large and stay out of git: set KOKORO_MODELS to the folder holding kokoro-v1.0.onnx and voices-v1.0.bin
+MODELS = os.environ.get('KOKORO_MODELS', os.path.join(ROOT, 'models', 'kokoro'))
 
 def style(name):
     """a voice name, or a mix of voices as 'am_michael*0.5+am_liam*0.5' (Kokoro voices are style vectors)"""
@@ -31,7 +33,7 @@ def voice_line(text, name='am_michael', speed=1.0, trim_db=-42):
         global _kokoro
         if _kokoro is None:
             from kokoro_onnx import Kokoro
-            _kokoro = Kokoro(os.path.join(ROOT, 'models', 'kokoro', 'kokoro-v1.0.onnx'), os.path.join(ROOT, 'models', 'kokoro', 'voices-v1.0.bin'))
+            _kokoro = Kokoro(os.path.join(MODELS, 'kokoro-v1.0.onnx'), os.path.join(MODELS, 'voices-v1.0.bin'))
         audio, sr = _kokoro.create(text, voice=style(name), speed=speed, lang='en-us')
         sf.write(path, signal.resample_poly(audio, SR, sr), SR)
     x, _ = sf.read(path)

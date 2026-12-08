@@ -2,6 +2,10 @@ import React from 'react';
 import { Composition, registerRoot } from 'remotion';
 import { A2 } from './films/A2.jsx';
 import TL from './films/a2.timeline.json';
+import { D3 } from './films/D3.jsx';
+import D3TL from './films/d3.timeline.json';
+import { E1 } from './films/E1.jsx';
+import E1TL from './films/e1.timeline.json';
 import { COURT_DURATION, Court } from './addeity/films/court.jsx';
 import { DEC31_DURATION, Dec31 } from './addeity/films/dec31.jsx';
 import { SAAS_DURATION, SaasIntro } from './addeity/films/saas.jsx';
@@ -11,6 +15,8 @@ import { LAUNCH_DURATION, Launch } from './addeity/films/launch.jsx';
 const Root = () => (
   <>
     <Composition id="A2" component={A2} durationInFrames={TL.frames} fps={TL.fps} width={1080} height={1920} />
+    <Composition id="D3" component={D3} durationInFrames={D3TL.frames} fps={30} width={1080} height={1920} />
+    <Composition id="E1" component={E1} durationInFrames={E1TL.frames} fps={30} width={1080} height={1920} />
     {/* Addeity films (src/addeity): run their soundtrack scripts in audio/addeity first */}
     <Composition id="Court" component={Court} durationInFrames={COURT_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="Dec31" component={Dec31} durationInFrames={DEC31_DURATION} fps={30} width={1080} height={1920} />

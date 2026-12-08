@@ -1,0 +1,354 @@
+{
+ "fps": 30,
+ "frames": 910,
+ "voice": "am_michael",
+ "speed": 1.12,
+ "scenes": [
+  {
+   "key": "hook",
+   "text": "Send yourself an enquiry. Right now. Did it arrive?",
+   "vo_start": 0.25,
+   "vo_len": 3.3,
+   "start": 0,
+   "end": 3.8,
+   "from": 0,
+   "dur": 114,
+   "vo_from": 8,
+   "words": [
+    {
+     "w": "Send",
+     "f": 8
+    },
+    {
+     "w": "yourself",
+     "f": 16
+    },
+    {
+     "w": "an",
+     "f": 30
+    },
+    {
+     "w": "enquiry.",
+     "f": 35
+    },
+    {
+     "w": "Right",
+     "f": 54
+    },
+    {
+     "w": "now.",
+     "f": 64
+    },
+    {
+     "w": "Did",
+     "f": 77
+    },
+    {
+     "w": "it",
+     "f": 84
+    },
+    {
+     "w": "arrive?",
+     "f": 89
+    }
+   ]
+  },
+  {
+   "key": "journey",
+   "text": "Watch where this one lands.",
+   "vo_start": 4.05,
+   "vo_len": 1.41,
+   "start": 3.8,
+   "end": 5.71,
+   "from": 114,
+   "dur": 57,
+   "vo_from": 122,
+   "words": [
+    {
+     "w": "Watch",
+     "f": 122
+    },
+    {
+     "w": "where",
+     "f": 130
+    },
+    {
+     "w": "this",
+     "f": 138
+    },
+    {
+     "w": "one",
+     "f": 145
+    },
+    {
+     "w": "lands.",
+     "f": 151
+    }
+   ]
+  },
+  {
+   "key": "months",
+   "text": "Eight months of enquiries. In a folder nobody opens. The owner thought business was slow.",
+   "vo_start": 5.96,
+   "vo_len": 5.351,
+   "start": 5.71,
+   "end": 11.561,
+   "from": 171,
+   "dur": 176,
+   "vo_from": 179,
+   "words": [
+    {
+     "w": "Eight",
+     "f": 179
+    },
+    {
+     "w": "months",
+     "f": 189
+    },
+    {
+     "w": "of",
+     "f": 200
+    },
+    {
+     "w": "enquiries.",
+     "f": 205
+    },
+    {
+     "w": "In",
+     "f": 227
+    },
+    {
+     "w": "a",
+     "f": 232
+    },
+    {
+     "w": "folder",
+     "f": 236
+    },
+    {
+     "w": "nobody",
+     "f": 247
+    },
+    {
+     "w": "opens.",
+     "f": 259
+    },
+    {
+     "w": "The",
+     "f": 275
+    },
+    {
+     "w": "owner",
+     "f": 281
+    },
+    {
+     "w": "thought",
+     "f": 291
+    },
+    {
+     "w": "business",
+     "f": 304
+    },
+    {
+     "w": "was",
+     "f": 318
+    },
+    {
+     "w": "slow.",
+     "f": 325
+    }
+   ]
+  },
+  {
+   "key": "check",
+   "text": "The free check shows what customers and AI can reach. 145 checks, 14 questions. Then send the test.",
+   "vo_start": 11.811,
+   "vo_len": 7.615,
+   "start": 11.561,
+   "end": 19.676,
+   "from": 347,
+   "dur": 243,
+   "vo_from": 354,
+   "words": [
+    {
+     "w": "The",
+     "f": 354
+    },
+    {
+     "w": "free",
+     "f": 363
+    },
+    {
+     "w": "check",
+     "f": 374
+    },
+    {
+     "w": "shows",
+     "f": 386
+    },
+    {
+     "w": "what",
+     "f": 398
+    },
+    {
+     "w": "customers",
+     "f": 409
+    },
+    {
+     "w": "and",
+     "f": 429
+    },
+    {
+     "w": "AI",
+     "f": 438
+    },
+    {
+     "w": "can",
+     "f": 445
+    },
+    {
+     "w": "reach.",
+     "f": 453
+    },
+    {
+     "w": "145",
+     "f": 473
+    },
+    {
+     "w": "checks,",
+     "f": 482
+    },
+    {
+     "w": "14",
+     "f": 500
+    },
+    {
+     "w": "questions.",
+     "f": 507
+    },
+    {
+     "w": "Then",
+     "f": 535
+    },
+    {
+     "w": "send",
+     "f": 545
+    },
+    {
+     "w": "the",
+     "f": 556
+    },
+    {
+     "w": "test.",
+     "f": 565
+    }
+   ]
+  },
+  {
+   "key": "split",
+   "text": "Your site might be working. Your enquiries might not be arriving.",
+   "vo_start": 19.926,
+   "vo_len": 3.697,
+   "start": 19.676,
+   "end": 23.873,
+   "from": 590,
+   "dur": 126,
+   "vo_from": 598,
+   "words": [
+    {
+     "w": "Your",
+     "f": 598
+    },
+    {
+     "w": "site",
+     "f": 606
+    },
+    {
+     "w": "might",
+     "f": 614
+    },
+    {
+     "w": "be",
+     "f": 623
+    },
+    {
+     "w": "working.",
+     "f": 628
+    },
+    {
+     "w": "Your",
+     "f": 646
+    },
+    {
+     "w": "enquiries",
+     "f": 654
+    },
+    {
+     "w": "might",
+     "f": 669
+    },
+    {
+     "w": "not",
+     "f": 678
+    },
+    {
+     "w": "be",
+     "f": 684
+    },
+    {
+     "w": "arriving.",
+     "f": 689
+    }
+   ]
+  },
+  {
+   "key": "cta",
+   "text": "Comment SCAN. Free, about a minute. Did yours arrive?",
+   "vo_start": 24.123,
+   "vo_len": 2.997,
+   "start": 23.873,
+   "end": 30.319,
+   "from": 716,
+   "dur": 194,
+   "vo_from": 724,
+   "words": [
+    {
+     "w": "Comment",
+     "f": 724
+    },
+    {
+     "w": "SCAN.",
+     "f": 735
+    },
+    {
+     "w": "Free,",
+     "f": 747
+    },
+    {
+     "w": "about",
+     "f": 757
+    },
+    {
+     "w": "a",
+     "f": 766
+    },
+    {
+     "w": "minute.",
+     "f": 769
+    },
+    {
+     "w": "Did",
+     "f": 784
+    },
+    {
+     "w": "yours",
+     "f": 790
+    },
+    {
+     "w": "arrive?",
+     "f": 799
+    }
+   ]
+  }
+ ]
+}

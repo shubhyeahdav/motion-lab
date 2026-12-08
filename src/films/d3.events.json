@@ -1,0 +1,36 @@
+{
+ "q": {
+  "text": "What do I fix first?",
+  "from": 2,
+  "to": 43
+ },
+ "n145": 59,
+ "tiles_from": 37,
+ "answer": 109,
+ "sort": 146,
+ "n14": 154,
+ "q1": 176,
+ "q2": 209,
+ "fold": 289,
+ "one_fix": 327,
+ "losing": 354,
+ "chips": [
+  409,
+  420,
+  452
+ ],
+ "sweep_from": 406,
+ "kept": 522,
+ "lost": 538,
+ "knows": 569,
+ "scan_from": 620,
+ "scan_letters": [
+  620,
+  623,
+  626,
+  629
+ ],
+ "reply": 638,
+ "ask": 633,
+ "loop_from": 754
+}

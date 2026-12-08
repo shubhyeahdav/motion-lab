@@ -1,0 +1,326 @@
+{
+ "fps": 30,
+ "frames": 764,
+ "voice": "am_michael",
+ "speed": 1.12,
+ "scenes": [
+  {
+   "key": "hook",
+   "text": "What do I fix first? 145 checks run. One answer.",
+   "vo_start": 0.25,
+   "vo_len": 4.12,
+   "start": 0,
+   "end": 4.62,
+   "from": 0,
+   "dur": 139,
+   "vo_from": 8,
+   "words": [
+    {
+     "w": "What",
+     "f": 8
+    },
+    {
+     "w": "do",
+     "f": 18
+    },
+    {
+     "w": "I",
+     "f": 25
+    },
+    {
+     "w": "fix",
+     "f": 30
+    },
+    {
+     "w": "first?",
+     "f": 39
+    },
+    {
+     "w": "145",
+     "f": 59
+    },
+    {
+     "w": "checks",
+     "f": 68
+    },
+    {
+     "w": "run.",
+     "f": 83
+    },
+    {
+     "w": "One",
+     "f": 100
+    },
+    {
+     "w": "answer.",
+     "f": 109
+    }
+   ]
+  },
+  {
+   "key": "sort",
+   "text": "Fourteen questions. What to fix first, and what it couldn't check.",
+   "vo_start": 4.87,
+   "vo_len": 3.323,
+   "start": 4.62,
+   "end": 8.443,
+   "from": 139,
+   "dur": 114,
+   "vo_from": 146,
+   "words": [
+    {
+     "w": "Fourteen",
+     "f": 146
+    },
+    {
+     "w": "questions.",
+     "f": 158
+    },
+    {
+     "w": "What",
+     "f": 176
+    },
+    {
+     "w": "to",
+     "f": 183
+    },
+    {
+     "w": "fix",
+     "f": 187
+    },
+    {
+     "w": "first,",
+     "f": 193
+    },
+    {
+     "w": "and",
+     "f": 204
+    },
+    {
+     "w": "what",
+     "f": 209
+    },
+    {
+     "w": "it",
+     "f": 216
+    },
+    {
+     "w": "couldn't",
+     "f": 221
+    },
+    {
+     "w": "check.",
+     "f": 233
+    }
+   ]
+  },
+  {
+   "key": "one",
+   "text": "Not a list of a hundred things. One fix. The one losing you customers.",
+   "vo_start": 8.693,
+   "vo_len": 4.45,
+   "start": 8.443,
+   "end": 13.393,
+   "from": 253,
+   "dur": 149,
+   "vo_from": 261,
+   "words": [
+    {
+     "w": "Not",
+     "f": 261
+    },
+    {
+     "w": "a",
+     "f": 268
+    },
+    {
+     "w": "list",
+     "f": 272
+    },
+    {
+     "w": "of",
+     "f": 280
+    },
+    {
+     "w": "a",
+     "f": 285
+    },
+    {
+     "w": "hundred",
+     "f": 289
+    },
+    {
+     "w": "things.",
+     "f": 302
+    },
+    {
+     "w": "One",
+     "f": 320
+    },
+    {
+     "w": "fix.",
+     "f": 327
+    },
+    {
+     "w": "The",
+     "f": 340
+    },
+    {
+     "w": "one",
+     "f": 347
+    },
+    {
+     "w": "losing",
+     "f": 354
+    },
+    {
+     "w": "you",
+     "f": 365
+    },
+    {
+     "w": "customers.",
+     "f": 372
+    }
+   ]
+  },
+  {
+   "key": "minute",
+   "text": "Free. Plain English. About a minute.",
+   "vo_start": 13.643,
+   "vo_len": 1.866,
+   "start": 13.393,
+   "end": 15.759,
+   "from": 402,
+   "dur": 71,
+   "vo_from": 409,
+   "words": [
+    {
+     "w": "Free.",
+     "f": 409
+    },
+    {
+     "w": "Plain",
+     "f": 420
+    },
+    {
+     "w": "English.",
+     "f": 428
+    },
+    {
+     "w": "About",
+     "f": 442
+    },
+    {
+     "w": "a",
+     "f": 449
+    },
+    {
+     "w": "minute.",
+     "f": 452
+    }
+   ]
+  },
+  {
+   "key": "kept",
+   "text": "Every check is a customer kept, or lost. The number knows which.",
+   "vo_start": 16.009,
+   "vo_len": 3.781,
+   "start": 15.759,
+   "end": 20.04,
+   "from": 473,
+   "dur": 128,
+   "vo_from": 480,
+   "words": [
+    {
+     "w": "Every",
+     "f": 480
+    },
+    {
+     "w": "check",
+     "f": 490
+    },
+    {
+     "w": "is",
+     "f": 499
+    },
+    {
+     "w": "a",
+     "f": 504
+    },
+    {
+     "w": "customer",
+     "f": 508
+    },
+    {
+     "w": "kept,",
+     "f": 522
+    },
+    {
+     "w": "or",
+     "f": 533
+    },
+    {
+     "w": "lost.",
+     "f": 538
+    },
+    {
+     "w": "The",
+     "f": 552
+    },
+    {
+     "w": "number",
+     "f": 558
+    },
+    {
+     "w": "knows",
+     "f": 569
+    },
+    {
+     "w": "which.",
+     "f": 578
+    }
+   ]
+  },
+  {
+   "key": "cta",
+   "text": "Comment SCAN. What do you fix first?",
+   "vo_start": 20.29,
+   "vo_len": 2.095,
+   "start": 20.04,
+   "end": 25.451,
+   "from": 601,
+   "dur": 163,
+   "vo_from": 609,
+   "words": [
+    {
+     "w": "Comment",
+     "f": 609
+    },
+    {
+     "w": "SCAN.",
+     "f": 620
+    },
+    {
+     "w": "What",
+     "f": 633
+    },
+    {
+     "w": "do",
+     "f": 640
+    },
+    {
+     "w": "you",
+     "f": 645
+    },
+    {
+     "w": "fix",
+     "f": 651
+    },
+    {
+     "w": "first?",
+     "f": 657
+    }
+   ]
+  }
+ ]
+}

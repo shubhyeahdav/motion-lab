@@ -41,3 +41,15 @@ Rules this repo works to. Each one names where it came from. New rules are added
     encoding, then measure the true peak on the encoded file.
 12. **Check the caption lane on every camera key.** At 1.5× zoom a card's bottom edge moves into the caption at
     y 1452; frame the subject so it ends above about y 1380.
+
+## From building D3 and E1
+13. **Three numbers in a row need three different stagings.** 145 lands on a table, 14 heads columns, 1 turns in a
+    spotlight. The same hero PNG in the same spot three times reads as a slide deck.
+14. **3D heroes move as PNG sequences.** Blender renders a short turn or a looping flight (48 and 36 frames, RGBA);
+    Remotion plays frame `f - start`, held or looped. Real light on a real turn sells "premium" more than any CSS tilt.
+15. **Let one object carry the story.** The envelope is the subject of E1 from the Send click to the spam folder;
+    the viewer follows it instead of reading labels.
+16. **Hand-offs that share a ground can share a scene.** D3's hook and sort live in one component so the 145 tiles
+    fly straight into their columns; a transition there would break the one idea.
+17. **Storyboards are rendered from the build,** six stills on one sheet with words, staging, camera, sound and the
+    dopamine-ladder tag, so the approval sheet and the film cannot disagree.
