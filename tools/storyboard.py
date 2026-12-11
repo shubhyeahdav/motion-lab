@@ -10,6 +10,39 @@ def font(name, size):
 H1, B, R, M, MS = font('segoeuib.ttf', 46), font('segoeuib.ttf', 25), font('segoeui.ttf', 24), font('consolab.ttf', 21), font('consola.ttf', 20)
 
 BOARDS = {
+ 'p1-minute': {
+  'title': 'P1  About a minute  (draft for approval)',
+  'line': 'Hook: "What can a website tell you in about a minute?"  about 20 s, 9:16, Convert. Kora Homes is a fictional EXAMPLE.',
+  'shots': [
+   (2, '0:00-0:03', 'What can a website tell you in about a minute?', 'Warm paper. The EXAMPLE phone fills the frame inside a thin timer ring that has just started.', 'Opens composed on frame 0 (the poster); slow push in 1.0 to 1.06.', 'Room tone, one clock tick on "minute".', 'STOP: the question'),
+   (3, '0:03-0:06', 'The check reads it the way customers and AI do.', 'Slate. A reading line passes down the page; readable parts box green, the hero picture dashes red: text inside can’t be read.', 'Locked; the line does the moving.', 'Scan hiss under the line, tick per box.', 'LEAN: what does it see'),
+   (4, '0:06-0:08', '145 checks.', 'Thin satin 145 lands above the dimmed phone; CHECKS settles under it.', 'Small settle from 1.04 to 1.0 on the land.', 'Whoosh 3 f before, thud 2 f after.', 'STUN: the number'),
+   (5, '0:08-0:12', 'Then 14 questions, in plain English.', 'Glass. Three question cards drop in a loose fan with answers about the EXAMPLE site; a 14 sits top right.', 'Slow rise up the fan.', 'Pluck per card.', 'LEAN: my questions'),
+   (6, '0:12-0:15', 'And the one thing to fix first.', 'Paper. One card stays: FIX FIRST, put the price and phone in text. Ink 1 beside it.', 'Hold. Longest stillness before the CTA.', 'Half a beat of silence, then the card lands.', 'STUN: one answer'),
+   (7, '0:15-0:20', 'Comment SCAN. Free, about a minute.', 'Shared graphite key row presses S, C, A, N; the comment box rises and is answered. Longest beat.', 'Eases from 1.25x to 1.0.', 'Key per letter, soft chime on the reply.', 'CTA: comment keyword'),
+  ]},
+ 'p2-agreed': {
+  'title': 'P2  Agreed first  (draft for approval)',
+  'line': 'Hook: "Most website fixes start with a guess. And a bill."  about 22 s, 9:16, Convert. Amounts blurred; no prices for the service.',
+  'shots': [
+   (8, '0:00-0:03', 'Most website fixes start with a guess. And a bill.', 'Paper. An invoice tape with open-ended lines unrolls from the top of frame; every amount blurred.', 'Tilt down along the tape, then stop.', 'Printer chatter, cut dead on "bill".', 'STOP: a cost everyone knows'),
+   (9, '0:03-0:06', 'Here, the check comes first.', 'Hard cut to slate. The EXAMPLE phone, check view: hero dashed red, findings tagged.', 'Locked.', 'Room tone, one tick.', 'SNAPBACK: a different order'),
+   (10, '0:06-0:11', 'Then a fixed price, agreed before any work starts.', 'A quote card slides in: the fix in one line, a blurred fixed price, Agreed signed in ink. The paper FIXED tag drops beside it.', 'Settles from 1.06 to 1.0 with the tag.', 'Pen stroke on "agreed", tag thud.', 'LEAN: no surprise cost'),
+   (11, '0:11-0:14', 'The fix goes in.', 'Before and after phones; a blue wipe line moves left to right, and the facts come out of the picture into text.', 'Locked; the wipe moves.', 'Soft swish on the wipe.', 'STUN: before and after'),
+   (12, '0:14-0:17', 'Then run it again.', 'Slate. The fixed page, check view, all green; the loop ring turns once.', 'Small push to the green boxes.', 'Ring riser, tick per green box.', 'SNAPBACK: proof'),
+   (13, '0:17-0:22', 'Comment SCAN. A fixed price, agreed first.', 'Shared graphite CTA. Longest beat.', 'Eases from 1.25x to 1.0.', 'Key per letter, chime on the reply.', 'CTA: comment keyword'),
+  ]},
+ 'p3-plain': {
+  'title': 'P3  Plain English  (draft for approval)',
+  'line': 'Hook: "Website reports read like this."  about 16 s, 9:16, Spread. Generic technical terms only; findings are about the EXAMPLE site.',
+  'shots': [
+   (14, '0:00-0:02', 'Website reports read like this.', 'Slate. A wall of technical findings in mono type, uneven brightness.', 'Slow drift up the wall.', 'Low data hum.', 'STOP: recognition'),
+   (15, '0:02-0:05', 'The check says it like this.', 'The wall blurs back; one plain card comes forward: customers can’t find your price.', 'Rack focus from wall to card.', 'Hum drops out; a single clean tone.', 'SNAPBACK: relief'),
+   (16, '0:05-0:08', 'Your price is inside a picture, not in text.', 'Paper. The EXAMPLE hero, check view: dashed red box, PICTURE: TEXT INSIDE CAN’T BE READ.', 'Push to the tag.', 'Tick on "picture".', 'STUN: the finding'),
+   (17, '0:08-0:11', 'Your phone number only shows at the very bottom.', 'The phone scrolled to the footer; the footer line is boxed red: PHONE: FOOTER ONLY.', 'Scroll down the page, stop on the footer.', 'Scroll whir, tick on "bottom".', 'STUN: second finding'),
+   (18, '0:11-0:13', '14 questions. Plain English. One thing to fix first.', 'Glass. Three lines of type, the middle one in blue.', 'Locked.', 'Three soft hits, one per line.', 'LEAN: the promise'),
+   (19, '0:13-0:16', 'Comment SCAN. Get yours in plain English.', 'Shared graphite CTA. Longest beat.', 'Eases from 1.25x to 1.0.', 'Key per letter, chime on the reply.', 'CTA: comment keyword'),
+  ]},
  'a2': {
   'title': 'A2  Two sites, one question  rev 3',
   'line': 'Hook: "Why doesn’t ChatGPT recommend you?"  42.5 s, loops to frame 1. Rev 3: thin satin 3D, shared graphite CTA.',

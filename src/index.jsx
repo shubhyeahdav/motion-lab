@@ -9,6 +9,7 @@ import E1TL from './films/e1.timeline.json';
 import { XRay } from './films/XRay.jsx';
 import XTL from './films/xray.timeline.json';
 import { LF59Stills, LF59_STILLS } from './films/LF59Stills.jsx';
+import { PromoSlateStills, PROMO_STILLS } from './films/PromoSlateStills.jsx';
 import { COURT_DURATION, Court } from './brand/films/court.jsx';
 import { DEC31_DURATION, Dec31 } from './brand/films/dec31.jsx';
 import { SAAS_DURATION, SaasIntro } from './brand/films/saas.jsx';
@@ -22,6 +23,7 @@ const Root = () => (
     <Composition id="XRay" component={XRay} durationInFrames={XTL.frames} fps={30} width={1080} height={1920} />
     <Composition id="E1" component={E1} durationInFrames={E1TL.frames} fps={30} width={1080} height={1920} />
     {/* long-form 16:9 mock-up stills, one per frame (approval gate) */}
+    <Composition id="PromoSlateStills" component={PromoSlateStills} durationInFrames={PROMO_STILLS} fps={30} width={1080} height={1920} />
     <Composition id="LF59Stills" component={LF59Stills} durationInFrames={LF59_STILLS} fps={30} width={1920} height={1080} />
     {/* Company films (src/brand): run their soundtrack scripts in audio/brand first */}
     <Composition id="Court" component={Court} durationInFrames={COURT_DURATION} fps={30} width={1080} height={1920} />
