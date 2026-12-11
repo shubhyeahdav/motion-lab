@@ -10,6 +10,39 @@ def font(name, size):
 H1, B, R, M, MS = font('segoeuib.ttf', 46), font('segoeuib.ttf', 25), font('segoeui.ttf', 24), font('consolab.ttf', 21), font('consola.ttf', 20)
 
 BOARDS = {
+ 'a2-street': {
+  'title': 'A2 v4  Why doesn’t ChatGPT recommend you?  street treatment (draft)',
+  'line': 'Playbook v3 brief. 34 s, 9:16. Warm readable shop vs frosted invisible shop (Blender, rough glass). OWNER FILMS the live ChatGPT answer.',
+  'shots': [
+   (0, '0:00-0:03', 'I asked ChatGPT for the best in Kathmandu.', 'Frame 0: dusk street, the Reader already walking; the live ChatGPT answer (owner films, names blurred) sits above.', 'Slow push along the street, 30 mm.', 'Street air, one key tap.', 'STOP: the question'),
+   (1, '0:03-0:05', 'It named three.', 'The Reader’s list: three ticks land on "named" and "three"; the warm shop gets a Named chip. The frosted shop gets nothing.', 'Locked.', 'Tick per name.', 'LEAN: am I on it'),
+   (2, '0:05-0:07', 'Yours wasn’t one.', 'Front-on pair: warm Pine Row vs the frosted shop. 1 over the warm one, 0 dims over the frosted one on "wasn’t".', 'Locked; the frosted half darkens.', 'Low thud on "wasn’t".', 'STUN: the loss'),
+   (3, '0:07-0:12', 'Not worse. Unreadable. Fifty-nine characters.', 'Close on the frosted glass; 59 lands on "fifty-nine". NEEDS PROOF until a real scan.', 'Push in 1.0 to 1.08.', 'Silence 8 f, then the number.', 'STUN: the mechanism'),
+   (4, '0:12-0:20', '145 checks. 14 questions.', 'The glass clears; both shops warm; counters land on the spoken numbers.', 'Slow pull back.', 'Pitched ticks on each number.', 'SNAPBACK: the fix exists'),
+   (5, '0:20-0:34', 'Which side are you on? Comment SCAN.', 'Shared graphite CTA; loops to the frame-0 street.', 'Eases from 1.25x to 1.0.', 'Key per letter, chime on the reply.', 'CTA: comment keyword'),
+  ]},
+ 'c1-timer': {
+  'title': 'C1  Can a customer reach you in 30 seconds?  timer test (draft)',
+  'line': 'Playbook v3 brief. 33 s, 9:16. The phone scroll is filmed real by the owner; the Kora phone here is a stand-in. Ticks only at 30, 5 and 0.',
+  'shots': [
+   (6, '0:00-0:03', '30 seconds to reach you. Timer starts now.', 'Frame 0: the timer ring full at 30 above the EXAMPLE phone; it starts to drain on "now".', 'Locked.', 'Tick at 30.', 'STOP: a dare'),
+   (7, '0:03-0:07', 'Still scrolling?', 'The scroll hunt speeds up on "scrolling"; the clock reads 0:12.', 'Follows the scroll.', 'Scroll whir, no ticks.', 'LEAN: tension'),
+   (8, '0:07-0:10', 'Your customer left at five.', 'Freeze; the ring turns red at 5. NEEDS PROOF as a statistic, or keep it as a dare.', 'Hard freeze.', 'Silence, then one tick at 5.', 'STUN: the cost'),
+   (9, '0:10-0:15', 'Put the number where a thumb can reach it.', 'The fixed EXAMPLE page: the call card at the top pulses green on "reach".', 'Small push to the call card.', 'Soft pulse.', 'SNAPBACK: the fix'),
+   (10, '0:15-0:22', 'The check finds the number problem. The test finds the rest.', 'Check view: the footer-only phone boxed red.', 'Locked.', 'Tick on the red box.', 'LEAN: two tools'),
+   (11, '0:22-0:33', 'Your time? Comment it. Or comment SCAN.', 'Shared graphite CTA.', 'Eases from 1.25x to 1.0.', 'Key per letter, chime.', 'CTA: comment engine'),
+  ]},
+ 'd2-score': {
+  'title': 'D2  Four checked the paint  scoreboard (draft)',
+  'line': 'Playbook v3 brief. 30 s, 9:16. Checker names blurred; real report wording filmed by the owner; scores are EXAMPLE scores.',
+  'shots': [
+   (12, '0:00-0:03', 'Five checkers tested this site.', 'Frame 0: five report cards already landing; names blurred.', 'Slight settle.', 'Five ticks, pitched up.', 'STOP: the setup'),
+   (13, '0:03-0:06', 'Four checked the paint.', 'Four cards grey out on "paint" (state change, no label).', 'Locked.', 'Four soft drops.', 'LEAN: which one'),
+   (14, '0:06-0:11', 'High score. But scores don’t answer phones.', 'The gauge sweeps to 92, then cracks on "phones".', 'Push in on the crack.', 'Sweep riser, crack.', 'STUN: the turn'),
+   (15, '0:11-0:15', 'One checked the shop.', 'The fifth card comes forward: No, phone in the footer only.', 'Pull forward with the card.', 'Thud 2 f after.', 'STUN: the answer'),
+   (16, '0:15-0:22', 'Can a customer reach you? That’s the score that rings.', 'Before and after phones: the footer-only number, then the call card at the top.', 'Locked.', 'Soft swish.', 'SNAPBACK: the fix'),
+   (17, '0:22-0:30', 'Comment SCAN. The check reads the shop.', 'Shared graphite CTA.', 'Eases from 1.25x to 1.0.', 'Key per letter, chime.', 'CTA: comment keyword'),
+  ]},
  'p1-minute': {
   'title': 'P1  About a minute  (draft for approval)',
   'line': 'Hook: "What can a website tell you in about a minute?"  about 20 s, 9:16, Convert. Kora Homes is a fictional EXAMPLE.',

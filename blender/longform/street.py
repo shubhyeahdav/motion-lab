@@ -134,6 +134,34 @@ PLATES = {
                       camera((0, -11, 2.6), (0, 0, 2.0), 35), render('lf-street-busy')),
 }
 
+# ── A2 (9:16): a warm readable shop beside a frosted, invisible one ──
+def portrait():
+    sc = bpy.context.scene; sc.render.resolution_x, sc.render.resolution_y = 1080, 1920
+
+def frosted(x, w=3.2, h=4.2):
+    """Frosted glass over the window and sign of the shop at x: the shop is there, but nothing on it can be read."""
+    m = bpy.data.materials.new('frost%d' % x); m.use_nodes = True
+    p = next(n for n in m.node_tree.nodes if n.type == 'BSDF_PRINCIPLED')
+    p.inputs['Base Color'].default_value = hexrgb('#E4ECF4'); p.inputs['Roughness'].default_value = 0.42
+    for k in ('Transmission Weight', 'Transmission'):
+        if k in p.inputs: p.inputs[k].default_value = 1.0; break
+    p.inputs['IOR'].default_value = 1.45
+    box((x - 0.2, -0.55, 1.5), (w * 0.86, 0.05, 2.2), m, 0.02)        # a pane well in front of the window: rough glass blurs by distance
+    box((x, -0.6, h - 0.95), (w * 0.9, 0.05, 0.78), m, 0.02)          # and of the sign
+
+def a2_street(lit_frost=0.3):
+    xs = street(lit_mask=[1, 1, 1, 1, lit_frost, 1, 1])
+    frosted(3.5, 3.2, 4.2)
+    return xs
+
+PLATES.update({
+    'a2street': lambda: (portrait(), a2_street(), reader((-0.9, -1.9)), customer((5.6, -2.0), '#5B6B8C'),
+                         camera((-2.2, -7.2, 1.75), (2.2, 0, 2.1), 30), render('a2-street')),
+    'a2pair':   lambda: (portrait(), a2_street(), camera((1.75, -6.8, 1.5), (1.75, 0, 2.35), 22), render('a2-pair')),
+    'a2clear':  lambda: (portrait(), street(), camera((1.75, -6.8, 1.5), (1.75, 0, 2.35), 22), render('a2-clear')),
+    'a2glass':  lambda: (portrait(), a2_street(), camera((3.3, -4.6, 1.9), (3.4, 0, 2.3), 30), render('a2-glass')),
+})
+
 if __name__ == '__main__':
     for k in [a for a in ARGS[1:] if a in PLATES] or list(PLATES):
         scene_base(); random.seed(59); PLATES[k]()
