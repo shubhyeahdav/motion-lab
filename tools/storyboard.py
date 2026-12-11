@@ -10,6 +10,39 @@ def font(name, size):
 H1, B, R, M, MS = font('segoeuib.ttf', 46), font('segoeuib.ttf', 25), font('segoeui.ttf', 24), font('consolab.ttf', 21), font('consola.ttf', 20)
 
 BOARDS = {
+ 'os-1': {
+  'title': 'OwnSect 1  Sixteen headlines  "We checked our own site" (draft)',
+  'line': 'Real captures of ownsect.com, measured 11 Dec 2026. About 32 s, 9:16. Owner voice, faceless. Confirm with the real check scan before saying "the check found".',
+  'shots': [
+   (0, '0:00-0:03', 'Our homepage is beautiful. So we checked it.', 'Frame 0: the real desktop hero in a browser, glass logo turning.', 'Slow push, slight turn.', 'Room tone, one key tap.', 'STOP: pride'),
+   (1, '0:03-0:06', 'A page gets one main headline.', 'The real hero headline lifts off the page as one card; the page dims.', 'Locked.', 'Soft lift.', 'LEAN: the rule'),
+   (2, '0:06-0:10', 'Ours had sixteen.', 'Fifteen more headline cards stack behind (real text, a demo name blurred); 16 lands on "sixteen". Source count; 4 to 8 show in the browser.', 'Small pull back.', 'Fifteen quick ticks, pitched up.', 'STUN: the count'),
+   (3, '0:10-0:14', 'One of them says: this page is not here.', 'The site\u2019s own 404 headline pulls forward, red; the rest dim.', 'Push to the card.', 'Silence, then one low note.', 'STUN: the joke on us'),
+   (4, '0:14-0:22', 'Sixteen headlines is no headline. Keep one.', 'The stack collapses into the page; one tick: h1 \u00d7 1.', 'Settle.', 'Thud 2 f after.', 'SNAPBACK: the fix'),
+   (5, '0:22-0:32', 'We fixed ours. Check yours. Comment SCAN.', 'Shared CTA. "We fixed ours" only once the fix is live.', 'Eases from 1.25x to 1.0.', 'Key per letter, chime.', 'CTA: comment keyword'),
+  ]},
+ 'os-2': {
+  'title': 'OwnSect 2  The one we got right  the price (draft)',
+  'line': 'Real captures and the Chrome accessibility tree of ownsect.com/pricing, 11 Dec 2026. About 30 s. The owner records the real screen reader audio.',
+  'shots': [
+   (6, '0:00-0:03', 'Our price rolls into place.', 'Frame 0: the real pricing table.', 'Slow push.', 'Digit roll whir.', 'STOP: the show-off'),
+   (7, '0:03-0:07', 'Spinning digits. We expected a mess.', 'Close on $49; its two digit reels ghost below.', 'Push in.', 'Whir stops dead.', 'LEAN: suspicion'),
+   (8, '0:07-0:11', 'So we listened, with a screen reader.', 'Dark reader view, a waveform.', 'Locked.', 'The real screen reader voice.', 'LEAN: the test'),
+   (9, '0:11-0:16', 'Forty-nine dollars a month. Once.', 'What the reader says, line by line; $49 / month lit green.', 'Locked.', 'Clean tick on "Once".', 'STUN: the relief'),
+   (10, '0:16-0:22', 'The roll is for eyes. The words are for readers.', 'Two ticks under the real page: eyes, readers.', 'Settle.', 'Two soft ticks.', 'SNAPBACK: the principle'),
+   (11, '0:22-0:30', 'Does your price say itself? Comment SCAN.', 'Shared CTA.', 'Eases from 1.25x to 1.0.', 'Key per letter, chime.', 'CTA: comment keyword'),
+  ]},
+ 'os-3': {
+  'title': 'OwnSect 3  Five addresses, one page (draft)',
+  'line': 'Raw HTML of five ownsect.com pages, 11 Dec 2026: 2 of 2,032 lines differ. About 34 s.',
+  'shots': [
+   (12, '0:00-0:03', 'Five pages. Pricing. Contact. About.', 'Frame 0: five real addresses, typed one per word.', 'Locked.', 'Key taps on each page name.', 'STOP: the setup'),
+   (13, '0:03-0:07', 'Before the scripts run, each sends this.', 'Five documents fan out, identical.', 'Small pull back.', 'Paper fan.', 'LEAN: wait'),
+   (14, '0:07-0:11', 'The same text. Only the title changes.', '2,032 lines; the only difference is the title, red and green.', 'Push to the diff.', 'Tick on "title".', 'STUN: the proof'),
+   (15, '0:11-0:16', 'A reader that doesn\u2019t run scripts sees one page, five times.', 'Five cards merge into one: \u00d75.', 'Locked.', 'Low thud.', 'STUN: the cost'),
+   (16, '0:16-0:24', 'What we got right: every image described. Now each page needs its own words.', 'Ticks: 12 of 12 images, schema, llms.txt; then the open item.', 'Settle.', 'Three ticks, one rising note.', 'SNAPBACK: fair and fixable'),
+   (17, '0:24-0:34', '145 checks, about a minute. Comment SCAN.', 'Shared CTA.', 'Eases from 1.25x to 1.0.', 'Key per letter, chime.', 'CTA: comment keyword'),
+  ]},
  'a2-street': {
   'title': 'A2 v4  Why doesn’t ChatGPT recommend you?  street treatment (draft)',
   'line': 'Playbook v3 brief. 34 s, 9:16. Warm readable shop vs frosted invisible shop (Blender, rough glass). OWNER FILMS the live ChatGPT answer.',
