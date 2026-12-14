@@ -1,0 +1,145 @@
+{
+ "phrases": [
+  {
+   "beat": "wide",
+   "text": "In this town,",
+   "at": 0.1,
+   "to": 1.056
+  },
+  {
+   "beat": "wide",
+   "text": "everybody's name shows up.",
+   "at": 1.096,
+   "to": 2.642
+  },
+  {
+   "beat": "wide",
+   "text": "Except mine.",
+   "at": 2.882,
+   "to": 3.845
+  },
+  {
+   "beat": "row",
+   "text": "The bakery?",
+   "at": 4.0,
+   "to": 4.819
+  },
+  {
+   "beat": "row",
+   "text": "Its name.",
+   "at": 4.939,
+   "to": 5.708
+  },
+  {
+   "beat": "row",
+   "text": "The florist?",
+   "at": 5.868,
+   "to": 6.769
+  },
+  {
+   "beat": "row",
+   "text": "Its name.",
+   "at": 6.889,
+   "to": 7.658
+  },
+  {
+   "beat": "row",
+   "text": "Huss.",
+   "at": 7.858,
+   "to": 8.394
+  },
+  {
+   "beat": "mine",
+   "text": "Mine?",
+   "at": 8.64,
+   "to": 9.252
+  },
+  {
+   "beat": "mine",
+   "text": "Vite, plus React.",
+   "at": 9.512,
+   "to": 10.725
+  },
+  {
+   "beat": "mine",
+   "text": "Huss, huss.",
+   "at": 11.185,
+   "to": 12.015
+  },
+  {
+   "beat": "search",
+   "text": "A starter title.",
+   "at": 12.46,
+   "to": 13.589
+  },
+  {
+   "beat": "search",
+   "text": "It can end up as your name, in search.",
+   "at": 13.809,
+   "to": 15.718
+  },
+  {
+   "beat": "change",
+   "text": "So I changed one line.",
+   "at": 16.14,
+   "to": 17.649
+  },
+  {
+   "beat": "now",
+   "text": "Now it says my name.",
+   "at": 19.44,
+   "to": 20.663
+  },
+  {
+   "beat": "now",
+   "text": "What does yours say?",
+   "at": 20.923,
+   "to": 22.034
+  }
+ ],
+ "keys": [
+  16.35,
+  16.413,
+  16.465,
+  16.515,
+  16.55,
+  16.596,
+  16.675,
+  16.717,
+  16.749,
+  16.829,
+  16.884,
+  16.914,
+  16.982,
+  17.011,
+  17.074,
+  17.138,
+  17.177,
+  17.232,
+  17.271,
+  17.345,
+  17.387,
+  17.431,
+  17.499,
+  17.558,
+  17.596,
+  17.654,
+  17.713,
+  17.75
+ ],
+ "frost": [
+  17.85,
+  18.55
+ ],
+ "card": 12.45,
+ "code": "<title>Kora Ceramics</title>",
+ "cuts": [
+  0.0,
+  3.9,
+  8.5,
+  12.3,
+  16.0,
+  19.2
+ ],
+ "total": 23.0
+}

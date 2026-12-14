@@ -7,6 +7,7 @@ import { DEC31_DURATION, Dec31 } from './addeity/films/dec31.jsx';
 import { SAAS_DURATION, SaasIntro } from './addeity/films/saas.jsx';
 import { READS_DURATION, Reads } from './addeity/films/reads.jsx';
 import { LAUNCH_DURATION, Launch } from './addeity/films/launch.jsx';
+import { TOWN_DURATION, Town } from './addeity/films/town.jsx';
 
 const Root = () => (
   <>
@@ -17,6 +18,7 @@ const Root = () => (
     <Composition id="Saas" component={SaasIntro} durationInFrames={SAAS_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="Reads" component={Reads} durationInFrames={READS_DURATION} fps={30} width={1080} height={1920} />
     <Composition id="Launch" component={Launch} durationInFrames={LAUNCH_DURATION} fps={30} width={1080} height={1920} />
+    <Composition id="Town" component={Town} durationInFrames={TOWN_DURATION} fps={30} width={1080} height={1920} />
   </>
 );
 registerRoot(Root);

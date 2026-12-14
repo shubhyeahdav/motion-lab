@@ -1,0 +1,9 @@
+{"voice":["am_michael*0.5+am_liam*0.5",1.12],
+ "beats":[
+  {"id":"wide","at":0.0,"phrases":[["In this town,",0.10],["everybody's name shows up.",0.04],["Except mine.",0.24]]},
+  {"id":"row","at":3.9,"phrases":[["The bakery?",0.10],["Its name.",0.12],["The florist?",0.16],["Its name.",0.12],["Huss.",0.20]]},
+  {"id":"mine","at":8.5,"phrases":[["Mine?",0.14],["Vite, plus React.",0.26],["Huss, huss.",0.46]]},
+  {"id":"search","at":12.3,"phrases":[["A starter title.",0.16],["It can end up as your name, in search.",0.22]]},
+  {"id":"change","at":16.0,"phrases":[["So I changed one line.",0.14]]},
+  {"id":"now","at":19.2,"phrases":[["Now it says my name.",0.24],["What does yours say?",0.26]]}],
+ "total":23.0,"code":"<title>Kora Ceramics</title>","type":[16.35,17.75],"frost":[17.85,18.55],"card":12.45}

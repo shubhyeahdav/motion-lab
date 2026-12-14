@@ -30,6 +30,18 @@ Rules this repo works to. Each one names where it came from. New rules are added
 17. **Only licensed files leave the machine.** Library sounds and textures whose licences allow use only inside your
     own project stay out of a public repo; keep stand-ins that anyone may use.
 
+18. **Layer real recordings.** A synthesised effect sounds cheap next to a voice. Each hit is a sharp recorded start, a body
+    with weight, and a shared room.
+19. **Let a background sound carry the story.** When a hum stops with the light, the silence makes the point.
+20. **Look, then motion, then quality.** Approve stills; run the whole film at a fifth of the size (about a minute); only
+    then render it properly. The small pass catches hidden parts, objects crossing the headline and shots that stand still.
+21. **Study two or three premium references first** and write down why each looks expensive. Copy the reason, never the
+    footage.
+22. **One colour per product, one light per state.** Warm means alive, cold means expired; the change lands on the key word.
+23. **The first frame is the cover.** The full hook line is readable at frame 0 and at 120 px wide.
+24. **Say the noun again.** A pronoun that points two shots back is lost on a phone.
+25. **Read the finished file three times.** If the checksums differ, suspect the machine, not the edit.
+
 ## From building A2 (rev 1)
 8. **Audio first.** Voice and sound are generated before picture; the mixer writes the frame of every event to
    `*.events.json`, and the picture reads it. Picture and sound cannot drift.
